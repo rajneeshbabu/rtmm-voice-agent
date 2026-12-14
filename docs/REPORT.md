@@ -116,7 +116,7 @@ On the local-VLM runs, where a fake model server shared the same two CPU cores, 
 
 **Not every new sound is an interruption.** The fast one-window rule now applies only while agent audio is actually playing. If the user starts talking again after end of turn but before any audio, they had not finished: the pending answer is dropped and their next words are merged into the same turn. If that sound turns out to be a blip, the original question is answered anyway. Before this change, a single VAD blip in that gap cancelled one answer in 55 turns.
 
-**Echo trade-off.** With simulated residual echo at −30 dB (the agent's voice leaking back after the browser's echo cancellation), an earlier run of the one-window rule produced 1 false barge-in in 11 turns; the latest run produced none. A guarded setting (2 windows at p ≥ 0.7) produced none in 4 runs but slowed "stop" to about 160 ms. The fast setting is the default for headsets; the page's **On speakers** switch selects the guarded one.
+**Echo trade-off.** With simulated residual echo at −30 dB (the agent's voice leaking back after the browser's echo cancellation), the one-window rule produced no false barge-ins in 11 turns, but it has little margin against louder echo. A guarded setting (2 windows at p ≥ 0.7) also produced none, in 22 turns, but slowed "stop" from a client median of 57 ms to 128 ms (`results/benchmark.json`). The fast setting is the default for headsets; the page's **On speakers** switch selects the guarded one.
 
 With headphones, the browser client also ducks playback to 25% on a local loudness spike while the agent talks, restoring it after 400 ms if the server does not confirm. That softens the fricative case perceptually, but the figures above do not count it.
 
@@ -169,6 +169,5 @@ Models are downloaded from the sherpa-onnx GitHub releases (about 400 MB). `sher
 
 ## Demo files
 
-- `demo/demo.mp4`: a recorded 74 s simulated session with its real mic and agent audio, live transcript, per-turn TTFAB, both barge-ins, and the images the VLM received.
-- `demo/browser_client_demo.mp4`: the browser client in headless Chrome (fake camera and mic), recorded with an in-page recorder that has since been removed: spoken, typed and interrupted turns, with both voices.
-- The real-webcam demo: a screen recording of the browser client, with the agent running on the GPU server.
+- The demo video is a screen recording of the browser client with a real webcam and voice, the agent running on the GPU server (Qwen3-VL-8B in vLLM, Whisper large-v3-turbo).
+- `make demo` renders a video of the scripted 74 s simulated session (`demo/demo.mp4`, not committed) with its real mic and agent audio, live transcript, per-turn TTFAB, both barge-ins and the images the VLM received.

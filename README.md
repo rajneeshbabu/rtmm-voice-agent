@@ -250,7 +250,7 @@ Example: `RTMM_HF_MODEL=Qwen/Qwen3-VL-4B-Instruct CUDA_VISIBLE_DEVICES=1 ./run.s
 | `tests/` | unit tests and an end-to-end session test |
 | `docs/` | technical report and charts |
 | `results/` | benchmark and evaluation data |
-| `demo/` | demo videos and the scripts that produced them |
+| `demo/` | `make demo` renders a video of a scripted session; `browser_check.py` drives the browser client in headless Chrome |
 
 ---
 

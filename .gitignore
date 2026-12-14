@@ -25,4 +25,5 @@ bench/audio_cache/
 demo/_session.pkl
 demo/_mix.wav
 demo/browser/
+demo/*.mp4
 .DS_Store
