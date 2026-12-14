@@ -1,6 +1,6 @@
 # Real-Time Multimodal Voice Agent
 
-**Author:** Rajneesh Babu · **Report:** [`REPORT.pdf`](REPORT.pdf) · **Code:** https://github.com/rajneeshbabu/rtmm-voice-agent/tree/main
+**Author:** Rajneesh Babu, MTech, Computational and Data Sciences, IISc Bengaluru · **Report:** [`REPORT.pdf`](REPORT.pdf) · **Code:** https://github.com/rajneeshbabu/rtmm-voice-agent/tree/main
 
 A streaming video + voice assistant. You talk to it while your webcam is on; it watches the video continuously, understands your question, looks at the right camera frames with a vision-language model (VLM), and **starts speaking its answer about 0.3–0.4 s after you stop talking**. Talk over it and it stops mid-sentence (barge-in).
 
