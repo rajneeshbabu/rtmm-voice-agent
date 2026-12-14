@@ -17,7 +17,7 @@
   let agentTurn = null, duckTimer = null, loudRun = 0, speakers = false;
   const params = new URLSearchParams(location.search);
 
-  // UI state (also read by demo/browser_check.py through window.__rtmm)
+  // UI state
   const view = { lines: [], partial: '', last: null, p50: null, barge: null, kf: '', vlm: '',
                  seen: null, status: 'idle', textTtfab: null };
 

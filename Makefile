@@ -1,7 +1,7 @@
 PY ?= python3
 export PYTHONPATH := $(CURDIR)
 
-.PHONY: setup models serve test bench bench-quick eval charts demo docker
+.PHONY: setup models serve test bench bench-quick eval charts docker
 setup:            ## install deps + models
 	$(PY) -m pip install -r requirements.txt
 	./scripts/download_models.sh
@@ -20,7 +20,5 @@ bench:            ## full suite (~16 min on 2 CPU cores)
 	$(PY) -m bench.run_benchmark
 charts:
 	$(PY) -m bench.charts
-demo:             ## renders demo/demo.mp4 from a recorded simulated session
-	$(PY) -m demo.make_demo
 docker:
 	docker compose up --build

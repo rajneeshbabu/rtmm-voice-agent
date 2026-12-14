@@ -20,10 +20,6 @@ vllm-*.log
 rtmm-agent-*.log
 results/traces/
 
-# scratch outputs of the bench / demo scripts
+# scratch outputs of the bench scripts
 bench/audio_cache/
-demo/_session.pkl
-demo/_mix.wav
-demo/browser/
-demo/*.mp4
 .DS_Store

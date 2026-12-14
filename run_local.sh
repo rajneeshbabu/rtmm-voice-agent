@@ -7,7 +7,7 @@
 #   ./run_local.sh mock            # offline grounded mock (synthetic scenes only)
 #
 # Then open http://localhost:8765, allow camera + microphone, press Start.
-# Use headphones (or tick "On speakers"). "● Record demo" saves a video of the session.
+# Use headphones (or tick "On speakers").
 set -euo pipefail
 cd "$(dirname "$0")"
 BACKEND="${1:-ollama}"

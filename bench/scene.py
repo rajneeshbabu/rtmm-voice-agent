@@ -1,4 +1,4 @@
-"""Synthetic camera scene + scripted conversation used by benchmarks and the demo.
+"""Synthetic camera scene + scripted conversation used by the benchmarks and tests.
 
 The scene imitates a webcam: textured background, sensor noise, slow auto-exposure
 flicker and 1 px hand-held jitter (all of which a naive frame-differencing gate

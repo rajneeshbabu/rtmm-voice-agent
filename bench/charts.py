@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
 R = Path("results")      # benchmark / evaluation data
-D = Path("docs")         # charts, linked from README.md and docs/REPORT.md
+D = Path("docs")         # charts, linked from README.md and docs/REPORT.pdf
 BLUE, ORANGE, AQUA, YELLOW, VIOLET = "#257de0", "#f47230", "#00b894", "#f2a600", "#6a4ce2"
 INK, INK2, GRID = "#1f1f1f", "#6b6b6b", "#e6e6e6"
 

@@ -87,7 +87,6 @@ class Config:
     # ---- misc ----
     metrics_dir: str = str(ROOT / "results" / "traces")
     log_level: str = "INFO"
-    record_audio: bool = False          # dump per-session input/output wav (demo muxing)
 
     @classmethod
     def from_env(cls, **overrides) -> "Config":

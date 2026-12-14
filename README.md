@@ -69,7 +69,7 @@ Measured with the code in this repository: Qwen3-VL-8B in vLLM and Whisper on th
 
 ### Offline evaluations (CPU, real components)
 
-From [`docs/REPORT.md`](docs/REPORT.md), measured on a 2-core CPU VM. VAD, ASR, TTS, the vision gate, transport and orchestration are real; the VLM's *timing* was simulated there, so those latency figures are not GPU results.
+From the [technical report](docs/REPORT.pdf), measured on a 2-core CPU VM. VAD, ASR, TTS, the vision gate, transport and orchestration are real; the VLM's *timing* was simulated there, so those latency figures are not GPU results.
 
 | Requirement | Result |
 |---|---|
@@ -192,7 +192,7 @@ To make a demo video, record the screen together with system audio, so the agent
 * **Streaming output.** The first chunk is cut at the first clause or 2–4 words so audio starts early; later chunks follow sentence boundaries for natural prosody. Audio is paced ~240 ms ahead of real time, so the server knows what the user has heard and a cancelled turn never leaves seconds of audio buffered.
 * **Barge-in.** Speech onset while agent audio is audible sends `interrupt` first (the client flushes its playout buffer and drops packets of that turn), then cancels the VLM, TTS and sender tasks; closing the HTTP stream aborts generation in vLLM. History keeps only the part of the answer the user heard, marked "[interrupted by user]".
 
-Full design discussion and measurements: [`docs/REPORT.md`](docs/REPORT.md).
+Full design discussion and measurements: [`docs/REPORT.pdf`](docs/REPORT.pdf).
 
 ### Metric definitions
 
@@ -248,9 +248,8 @@ Example: `RTMM_HF_MODEL=Qwen/Qwen3-VL-4B-Instruct CUDA_VISIBLE_DEVICES=1 ./run.s
 | `scripts/download_models.sh` | speech models (resumes interrupted downloads) |
 | `bench/` | simulated client, benchmark runner, VAD and vision evaluations, VLM latency probe, charts |
 | `tests/` | unit tests and an end-to-end session test |
-| `docs/` | technical report and charts |
+| `docs/` | technical report (`REPORT.pdf`) and charts |
 | `results/` | benchmark and evaluation data |
-| `demo/` | `make demo` renders a video of a scripted session; `browser_check.py` drives the browser client in headless Chrome |
 
 ---
 
