@@ -1,0 +1,38 @@
+{
+ "0.35": {
+  "f1_mean": 0.942,
+  "eou_delay_ms_mean_of_p50": 383.7,
+  "premature_cuts": 0,
+  "spurious": 0,
+  "missed_eou": 10,
+  "conditions": 12,
+  "utterances_per_condition": 15
+ },
+ "0.55": {
+  "f1_mean": 0.942,
+  "eou_delay_ms_mean_of_p50": 236.4,
+  "premature_cuts": 0,
+  "spurious": 0,
+  "missed_eou": 2,
+  "conditions": 12,
+  "utterances_per_condition": 15
+ },
+ "0.7": {
+  "f1_mean": 0.942,
+  "eou_delay_ms_mean_of_p50": 184.7,
+  "premature_cuts": 0,
+  "spurious": 0,
+  "missed_eou": 4,
+  "conditions": 12,
+  "utterances_per_condition": 15
+ },
+ "0.8": {
+  "f1_mean": 0.942,
+  "eou_delay_ms_mean_of_p50": 157.2,
+  "premature_cuts": 2,
+  "spurious": 0,
+  "missed_eou": 6,
+  "conditions": 12,
+  "utterances_per_condition": 15
+ }
+}

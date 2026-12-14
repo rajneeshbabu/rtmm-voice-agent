@@ -1,0 +1,6678 @@
+{
+ "default": {
+  "summary": {
+   "runs": 5,
+   "turns": 55,
+   "turns_answered": 55,
+   "ttfab_client_ms": {
+    "p50": 456.8,
+    "p90": 502.1,
+    "p99": 514.8,
+    "mean": 455.3,
+    "under_500_pct": 87.3
+   },
+   "ttfab_server_ms": {
+    "p50": 392.8,
+    "p90": 407.4
+   },
+   "vad_end_lag_ms_p50": 48.0,
+   "stage_p50_ms": {
+    "endpoint_wait": 150.4,
+    "llm_first_token_rel_eou": 109.7,
+    "first_chunk_ready_rel_eou": 177.3,
+    "first_tts_done_rel_eou": 242.0,
+    "first_audio_sent_rel_eou": 242.2
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.745,
+   "image_tokens_mean": 332.6,
+   "bargein": {
+    "intended": 10,
+    "all_events": 11,
+    "client_ms_p50": 71.7,
+    "client_ms_max": 143.6,
+    "client_ms_all": [
+     143.6,
+     26.1,
+     129.3,
+     32.2,
+     135.1,
+     16.5,
+     128.0,
+     43.0,
+     100.3,
+     26.9
+    ],
+    "server_cancel_ms_p50": 14.5,
+    "vad_onset_error_ms_p50": 26.8
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1100,
+    "frames_dropped": 0,
+    "frames_gated": 1079,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 0.967,
+    "keyframe_ms_avg": 5.258,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 405.2,
+      "breakdown": {
+       "endpoint_wait": 158.8,
+       "spec_lead": 87.0,
+       "llm_first_token_rel_eou": 94.6,
+       "first_chunk_ready_rel_eou": 162.2,
+       "first_tts_done_rel_eou": 246.1,
+       "first_audio_sent_rel_eou": 246.4
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 24.3,
+      "ttfab_client_ms": 450.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 388.9,
+      "breakdown": {
+       "endpoint_wait": 144.5,
+       "spec_lead": 70.6,
+       "llm_first_token_rel_eou": 111.7,
+       "first_chunk_ready_rel_eou": 178.6,
+       "first_tts_done_rel_eou": 244.2,
+       "first_audio_sent_rel_eou": 244.4
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 48.2,
+      "ttfab_client_ms": 457.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 8,
+      "heard_as": "what color is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 386.6,
+      "breakdown": {
+       "endpoint_wait": 141.2,
+       "spec_lead": 67.3,
+       "llm_first_token_rel_eou": 115.2,
+       "first_chunk_ready_rel_eou": 182.7,
+       "first_tts_done_rel_eou": 245.2,
+       "first_audio_sent_rel_eou": 245.4
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 71.2,
+      "ttfab_client_ms": 478.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 9,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 394.2,
+      "breakdown": {
+       "endpoint_wait": 152.2,
+       "spec_lead": 76.3,
+       "llm_first_token_rel_eou": 105.9,
+       "first_chunk_ready_rel_eou": 173.2,
+       "first_tts_done_rel_eou": 241.8,
+       "first_audio_sent_rel_eou": 242.1
+      },
+      "image_tokens": 444,
+      "vad_end_lag_ms": 57.8,
+      "ttfab_client_ms": 472.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 10,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 401.7,
+      "breakdown": {
+       "endpoint_wait": 150.4,
+       "spec_lead": 77.0,
+       "llm_first_token_rel_eou": 104.9,
+       "first_chunk_ready_rel_eou": 172.8,
+       "first_tts_done_rel_eou": 251.1,
+       "first_audio_sent_rel_eou": 251.3
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 425.3,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 12,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 397.7,
+      "breakdown": {
+       "endpoint_wait": 141.6,
+       "spec_lead": 44.6,
+       "llm_first_token_rel_eou": 137.8,
+       "first_chunk_ready_rel_eou": 205.1,
+       "first_tts_done_rel_eou": 255.9,
+       "first_audio_sent_rel_eou": 256.1
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.6,
+      "ttfab_client_ms": 466.7,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 13,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 404.7,
+      "breakdown": {
+       "endpoint_wait": 149.7,
+       "spec_lead": 76.5,
+       "llm_first_token_rel_eou": 105.7,
+       "first_chunk_ready_rel_eou": 173.7,
+       "first_tts_done_rel_eou": 254.9,
+       "first_audio_sent_rel_eou": 255.1
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 88.7,
+      "ttfab_client_ms": 514.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 407.6,
+      "breakdown": {
+       "endpoint_wait": 146.0,
+       "spec_lead": 58.3,
+       "llm_first_token_rel_eou": 123.5,
+       "first_chunk_ready_rel_eou": 192.4,
+       "first_tts_done_rel_eou": 261.4,
+       "first_audio_sent_rel_eou": 261.7
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 431.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 16,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 381.2,
+      "breakdown": {
+       "endpoint_wait": 145.3,
+       "spec_lead": 78.3,
+       "llm_first_token_rel_eou": 103.0,
+       "first_chunk_ready_rel_eou": 169.8,
+       "first_tts_done_rel_eou": 235.7,
+       "first_audio_sent_rel_eou": 235.9
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 32.5,
+      "ttfab_client_ms": 434.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 17,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 405.0,
+      "breakdown": {
+       "endpoint_wait": 151.8,
+       "spec_lead": 59.0,
+       "llm_first_token_rel_eou": 122.5,
+       "first_chunk_ready_rel_eou": 189.9,
+       "first_tts_done_rel_eou": 253.0,
+       "first_audio_sent_rel_eou": 253.2
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 71.5,
+      "ttfab_client_ms": 496.9,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 19,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 403.7,
+      "breakdown": {
+       "endpoint_wait": 152.7,
+       "spec_lead": 77.8,
+       "llm_first_token_rel_eou": 104.1,
+       "first_chunk_ready_rel_eou": 171.5,
+       "first_tts_done_rel_eou": 250.7,
+       "first_audio_sent_rel_eou": 251.0
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 88.5,
+      "ttfab_client_ms": 512.6,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 5,
+      "server_detect_ms": 13.7,
+      "server_cancel_ms": 13.8,
+      "client_ms": null,
+      "vad_onset_error_ms": null,
+      "heard": "I can see three objects: a red circle, a green triangle, a blue square."
+     },
+     {
+      "turn_id": 12,
+      "server_detect_ms": 27.0,
+      "server_cancel_ms": 27.1,
+      "client_ms": 143.6,
+      "vad_onset_error_ms": 96.2,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 17,
+      "server_detect_ms": 13.7,
+      "server_cancel_ms": 13.8,
+      "client_ms": 26.1,
+      "vad_onset_error_ms": -8.1,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1101,
+     "frames_dropped": 0,
+     "frames_gated": 1080,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.948,
+     "keyframe_ms_avg": 5.768,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 147
+   },
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 1,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 379.1,
+      "breakdown": {
+       "endpoint_wait": 145.8,
+       "spec_lead": 77.7,
+       "llm_first_token_rel_eou": 103.3,
+       "first_chunk_ready_rel_eou": 172.5,
+       "first_tts_done_rel_eou": 233.1,
+       "first_audio_sent_rel_eou": 233.3
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 57.5,
+      "ttfab_client_ms": 457.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 4,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 367.9,
+      "breakdown": {
+       "endpoint_wait": 157.2,
+       "spec_lead": 90.9,
+       "llm_first_token_rel_eou": 91.1,
+       "first_chunk_ready_rel_eou": 158.6,
+       "first_tts_done_rel_eou": 210.5,
+       "first_audio_sent_rel_eou": 210.7
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 15.8,
+      "ttfab_client_ms": 404.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 6,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 395.6,
+      "breakdown": {
+       "endpoint_wait": 154.1,
+       "spec_lead": 95.9,
+       "llm_first_token_rel_eou": 86.3,
+       "first_chunk_ready_rel_eou": 152.5,
+       "first_tts_done_rel_eou": 241.2,
+       "first_audio_sent_rel_eou": 241.4
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 37.2,
+      "ttfab_client_ms": 453.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 7,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 406.8,
+      "breakdown": {
+       "endpoint_wait": 141.0,
+       "spec_lead": 70.6,
+       "llm_first_token_rel_eou": 112.1,
+       "first_chunk_ready_rel_eou": 178.2,
+       "first_tts_done_rel_eou": 265.7,
+       "first_audio_sent_rel_eou": 265.8
+      },
+      "image_tokens": 444,
+      "vad_end_lag_ms": 25.7,
+      "ttfab_client_ms": 453.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 8,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 381.1,
+      "breakdown": {
+       "endpoint_wait": 149.4,
+       "spec_lead": 74.9,
+       "llm_first_token_rel_eou": 107.4,
+       "first_chunk_ready_rel_eou": 175.5,
+       "first_tts_done_rel_eou": 231.5,
+       "first_audio_sent_rel_eou": 231.7
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 395.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 10,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 432.0,
+      "breakdown": {
+       "endpoint_wait": 142.2,
+       "spec_lead": 35.1,
+       "llm_first_token_rel_eou": 146.6,
+       "first_chunk_ready_rel_eou": 215.3,
+       "first_tts_done_rel_eou": 289.6,
+       "first_audio_sent_rel_eou": 289.8
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.9,
+      "ttfab_client_ms": 501.4,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 11,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 392.8,
+      "breakdown": {
+       "endpoint_wait": 149.3,
+       "spec_lead": 60.4,
+       "llm_first_token_rel_eou": 122.3,
+       "first_chunk_ready_rel_eou": 189.0,
+       "first_tts_done_rel_eou": 243.3,
+       "first_audio_sent_rel_eou": 243.5
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 55.2,
+      "ttfab_client_ms": 468.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 12,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 412.6,
+      "breakdown": {
+       "endpoint_wait": 145.6,
+       "spec_lead": 53.6,
+       "llm_first_token_rel_eou": 128.6,
+       "first_chunk_ready_rel_eou": 196.0,
+       "first_tts_done_rel_eou": 266.8,
+       "first_audio_sent_rel_eou": 267.0
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 436.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 386.7,
+      "breakdown": {
+       "endpoint_wait": 158.8,
+       "spec_lead": 93.6,
+       "llm_first_token_rel_eou": 89.4,
+       "first_chunk_ready_rel_eou": 157.4,
+       "first_tts_done_rel_eou": 227.6,
+       "first_audio_sent_rel_eou": 227.8
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 0.8,
+      "ttfab_client_ms": 407.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 15,
+      "heard_as": "pound me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 401.6,
+      "breakdown": {
+       "endpoint_wait": 154.4,
+       "spec_lead": 63.1,
+       "llm_first_token_rel_eou": 118.4,
+       "first_chunk_ready_rel_eou": 184.9,
+       "first_tts_done_rel_eou": 246.9,
+       "first_audio_sent_rel_eou": 247.1
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 68.6,
+      "ttfab_client_ms": 490.6,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 17,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 388.3,
+      "breakdown": {
+       "endpoint_wait": 153.2,
+       "spec_lead": 74.0,
+       "llm_first_token_rel_eou": 108.0,
+       "first_chunk_ready_rel_eou": 178.3,
+       "first_tts_done_rel_eou": 234.9,
+       "first_audio_sent_rel_eou": 235.1
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 93.6,
+      "ttfab_client_ms": 502.5,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 10,
+      "server_detect_ms": 14.4,
+      "server_cancel_ms": 14.5,
+      "client_ms": 129.3,
+      "vad_onset_error_ms": 94.4,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 15,
+      "server_detect_ms": 14.1,
+      "server_cancel_ms": 14.2,
+      "client_ms": 32.2,
+      "vad_onset_error_ms": -2.4,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1099,
+     "frames_dropped": 0,
+     "frames_gated": 1078,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.955,
+     "keyframe_ms_avg": 5.392,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 142
+   },
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 380.0,
+      "breakdown": {
+       "endpoint_wait": 152.5,
+       "spec_lead": 93.3,
+       "llm_first_token_rel_eou": 88.4,
+       "first_chunk_ready_rel_eou": 155.4,
+       "first_tts_done_rel_eou": 227.3,
+       "first_audio_sent_rel_eou": 227.6
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 90.1,
+      "ttfab_client_ms": 490.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 377.8,
+      "breakdown": {
+       "endpoint_wait": 143.0,
+       "spec_lead": 68.9,
+       "llm_first_token_rel_eou": 113.6,
+       "first_chunk_ready_rel_eou": 180.3,
+       "first_tts_done_rel_eou": 234.6,
+       "first_audio_sent_rel_eou": 234.8
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 48.2,
+      "ttfab_client_ms": 448.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 7,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 364.0,
+      "breakdown": {
+       "endpoint_wait": 153.9,
+       "spec_lead": 97.2,
+       "llm_first_token_rel_eou": 84.9,
+       "first_chunk_ready_rel_eou": 151.5,
+       "first_tts_done_rel_eou": 209.9,
+       "first_audio_sent_rel_eou": 210.1
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 37.5,
+      "ttfab_client_ms": 421.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 8,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 393.9,
+      "breakdown": {
+       "endpoint_wait": 141.9,
+       "spec_lead": 75.2,
+       "llm_first_token_rel_eou": 109.0,
+       "first_chunk_ready_rel_eou": 175.5,
+       "first_tts_done_rel_eou": 251.6,
+       "first_audio_sent_rel_eou": 252.0
+      },
+      "image_tokens": 444,
+      "vad_end_lag_ms": 25.4,
+      "ttfab_client_ms": 439.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 9,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 380.0,
+      "breakdown": {
+       "endpoint_wait": 150.7,
+       "spec_lead": 75.3,
+       "llm_first_token_rel_eou": 108.2,
+       "first_chunk_ready_rel_eou": 175.7,
+       "first_tts_done_rel_eou": 229.1,
+       "first_audio_sent_rel_eou": 229.3
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 394.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 11,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 407.2,
+      "breakdown": {
+       "endpoint_wait": 141.7,
+       "spec_lead": 46.1,
+       "llm_first_token_rel_eou": 135.7,
+       "first_chunk_ready_rel_eou": 204.1,
+       "first_tts_done_rel_eou": 265.3,
+       "first_audio_sent_rel_eou": 265.4
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.5,
+      "ttfab_client_ms": 476.1,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 13,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 383.6,
+      "breakdown": {
+       "endpoint_wait": 141.8,
+       "spec_lead": 61.2,
+       "llm_first_token_rel_eou": 121.1,
+       "first_chunk_ready_rel_eou": 188.2,
+       "first_tts_done_rel_eou": 241.6,
+       "first_audio_sent_rel_eou": 241.8
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 47.8,
+      "ttfab_client_ms": 452.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 402.2,
+      "breakdown": {
+       "endpoint_wait": 146.4,
+       "spec_lead": 57.8,
+       "llm_first_token_rel_eou": 124.6,
+       "first_chunk_ready_rel_eou": 192.9,
+       "first_tts_done_rel_eou": 255.6,
+       "first_audio_sent_rel_eou": 255.8
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 425.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 16,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 384.1,
+      "breakdown": {
+       "endpoint_wait": 161.9,
+       "spec_lead": 87.3,
+       "llm_first_token_rel_eou": 94.7,
+       "first_chunk_ready_rel_eou": 161.4,
+       "first_tts_done_rel_eou": 222.0,
+       "first_audio_sent_rel_eou": 222.2
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 0.8,
+      "ttfab_client_ms": 406.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 17,
+      "heard_as": "held me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 417.5,
+      "breakdown": {
+       "endpoint_wait": 155.2,
+       "spec_lead": 70.0,
+       "llm_first_token_rel_eou": 112.3,
+       "first_chunk_ready_rel_eou": 179.5,
+       "first_tts_done_rel_eou": 262.1,
+       "first_audio_sent_rel_eou": 262.3
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 69.4,
+      "ttfab_client_ms": 507.4,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 19,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 389.8,
+      "breakdown": {
+       "endpoint_wait": 150.6,
+       "spec_lead": 70.2,
+       "llm_first_token_rel_eou": 111.4,
+       "first_chunk_ready_rel_eou": 179.3,
+       "first_tts_done_rel_eou": 238.9,
+       "first_audio_sent_rel_eou": 239.1
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 77.9,
+      "ttfab_client_ms": 488.0,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 11,
+      "server_detect_ms": 25.9,
+      "server_cancel_ms": 26.0,
+      "client_ms": 135.1,
+      "vad_onset_error_ms": 88.7,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 17,
+      "server_detect_ms": 13.8,
+      "server_cancel_ms": 13.9,
+      "client_ms": 16.5,
+      "vad_onset_error_ms": -17.9,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1099,
+     "frames_dropped": 0,
+     "frames_gated": 1078,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.962,
+     "keyframe_ms_avg": 5.554,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 145
+   },
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 379.1,
+      "breakdown": {
+       "endpoint_wait": 145.4,
+       "spec_lead": 75.1,
+       "llm_first_token_rel_eou": 106.7,
+       "first_chunk_ready_rel_eou": 173.8,
+       "first_tts_done_rel_eou": 233.6,
+       "first_audio_sent_rel_eou": 233.7
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 57.1,
+      "ttfab_client_ms": 456.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 358.3,
+      "breakdown": {
+       "endpoint_wait": 156.9,
+       "spec_lead": 94.6,
+       "llm_first_token_rel_eou": 87.7,
+       "first_chunk_ready_rel_eou": 154.8,
+       "first_tts_done_rel_eou": 200.5,
+       "first_audio_sent_rel_eou": 201.4
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 15.6,
+      "ttfab_client_ms": 398.3,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 6,
+      "heard_as": "what colour is the circle mou",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 402.2,
+      "breakdown": {
+       "endpoint_wait": 153.3,
+       "spec_lead": 82.0,
+       "llm_first_token_rel_eou": 100.5,
+       "first_chunk_ready_rel_eou": 167.0,
+       "first_tts_done_rel_eou": 248.7,
+       "first_audio_sent_rel_eou": 248.9
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 38.1,
+      "ttfab_client_ms": 460.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 7,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 391.2,
+      "breakdown": {
+       "endpoint_wait": 149.2,
+       "spec_lead": 70.6,
+       "llm_first_token_rel_eou": 114.4,
+       "first_chunk_ready_rel_eou": 181.6,
+       "first_tts_done_rel_eou": 241.8,
+       "first_audio_sent_rel_eou": 242.0
+      },
+      "image_tokens": 276,
+      "vad_end_lag_ms": 58.0,
+      "ttfab_client_ms": 469.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 8,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 399.2,
+      "breakdown": {
+       "endpoint_wait": 149.0,
+       "spec_lead": 70.9,
+       "llm_first_token_rel_eou": 110.7,
+       "first_chunk_ready_rel_eou": 178.1,
+       "first_tts_done_rel_eou": 250.0,
+       "first_audio_sent_rel_eou": 250.2
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 413.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 10,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 413.0,
+      "breakdown": {
+       "endpoint_wait": 143.1,
+       "spec_lead": 54.0,
+       "llm_first_token_rel_eou": 128.2,
+       "first_chunk_ready_rel_eou": 196.4,
+       "first_tts_done_rel_eou": 269.7,
+       "first_audio_sent_rel_eou": 269.9
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.5,
+      "ttfab_client_ms": 481.9,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 11,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 384.6,
+      "breakdown": {
+       "endpoint_wait": 141.3,
+       "spec_lead": 69.1,
+       "llm_first_token_rel_eou": 114.4,
+       "first_chunk_ready_rel_eou": 182.5,
+       "first_tts_done_rel_eou": 243.2,
+       "first_audio_sent_rel_eou": 243.4
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 41.4,
+      "ttfab_client_ms": 446.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 12,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 403.4,
+      "breakdown": {
+       "endpoint_wait": 145.6,
+       "spec_lead": 53.9,
+       "llm_first_token_rel_eou": 128.7,
+       "first_chunk_ready_rel_eou": 196.1,
+       "first_tts_done_rel_eou": 257.5,
+       "first_audio_sent_rel_eou": 257.8
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 427.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 399.7,
+      "breakdown": {
+       "endpoint_wait": 161.0,
+       "spec_lead": 76.7,
+       "llm_first_token_rel_eou": 104.7,
+       "first_chunk_ready_rel_eou": 172.7,
+       "first_tts_done_rel_eou": 238.6,
+       "first_audio_sent_rel_eou": 238.8
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 0.8,
+      "ttfab_client_ms": 421.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 15,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 390.7,
+      "breakdown": {
+       "endpoint_wait": 153.8,
+       "spec_lead": 74.1,
+       "llm_first_token_rel_eou": 108.3,
+       "first_chunk_ready_rel_eou": 175.5,
+       "first_tts_done_rel_eou": 236.7,
+       "first_audio_sent_rel_eou": 236.9
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 69.7,
+      "ttfab_client_ms": 481.2,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 17,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 391.0,
+      "breakdown": {
+       "endpoint_wait": 152.8,
+       "spec_lead": 78.3,
+       "llm_first_token_rel_eou": 103.9,
+       "first_chunk_ready_rel_eou": 171.6,
+       "first_tts_done_rel_eou": 238.0,
+       "first_audio_sent_rel_eou": 238.2
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 104.2,
+      "ttfab_client_ms": 515.6,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 10,
+      "server_detect_ms": 23.6,
+      "server_cancel_ms": 23.7,
+      "client_ms": 128.0,
+      "vad_onset_error_ms": 81.7,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 15,
+      "server_detect_ms": 15.0,
+      "server_cancel_ms": 15.0,
+      "client_ms": 43.0,
+      "vad_onset_error_ms": 7.6,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1101,
+     "frames_dropped": 0,
+     "frames_gated": 1080,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.98,
+     "keyframe_ms_avg": 5.437,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 141
+   },
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what colour is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 403.9,
+      "breakdown": {
+       "endpoint_wait": 145.7,
+       "spec_lead": 75.0,
+       "llm_first_token_rel_eou": 107.1,
+       "first_chunk_ready_rel_eou": 174.1,
+       "first_tts_done_rel_eou": 257.8,
+       "first_audio_sent_rel_eou": 258.2
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 57.1,
+      "ttfab_client_ms": 481.3,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 362.6,
+      "breakdown": {
+       "endpoint_wait": 157.1,
+       "spec_lead": 96.7,
+       "llm_first_token_rel_eou": 85.1,
+       "first_chunk_ready_rel_eou": 152.9,
+       "first_tts_done_rel_eou": 205.4,
+       "first_audio_sent_rel_eou": 205.6
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 13.7,
+      "ttfab_client_ms": 396.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 7,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 385.5,
+      "breakdown": {
+       "endpoint_wait": 141.3,
+       "spec_lead": 69.2,
+       "llm_first_token_rel_eou": 113.4,
+       "first_chunk_ready_rel_eou": 180.2,
+       "first_tts_done_rel_eou": 244.0,
+       "first_audio_sent_rel_eou": 244.1
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 69.5,
+      "ttfab_client_ms": 475.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 8,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 388.0,
+      "breakdown": {
+       "endpoint_wait": 150.4,
+       "spec_lead": 72.8,
+       "llm_first_token_rel_eou": 112.0,
+       "first_chunk_ready_rel_eou": 180.4,
+       "first_tts_done_rel_eou": 237.4,
+       "first_audio_sent_rel_eou": 237.5
+      },
+      "image_tokens": 276,
+      "vad_end_lag_ms": 57.5,
+      "ttfab_client_ms": 466.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 9,
+      "heard_as": "where is the blue square",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 394.9,
+      "breakdown": {
+       "endpoint_wait": 156.7,
+       "spec_lead": 68.7,
+       "llm_first_token_rel_eou": 114.6,
+       "first_chunk_ready_rel_eou": 181.2,
+       "first_tts_done_rel_eou": 238.0,
+       "first_audio_sent_rel_eou": 238.2
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 26.6,
+      "ttfab_client_ms": 442.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 11,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 379.1,
+      "breakdown": {
+       "endpoint_wait": 144.0,
+       "spec_lead": 59.7,
+       "llm_first_token_rel_eou": 122.3,
+       "first_chunk_ready_rel_eou": 191.8,
+       "first_tts_done_rel_eou": 234.9,
+       "first_audio_sent_rel_eou": 235.1
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.0,
+      "ttfab_client_ms": 453.9,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 12,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 377.9,
+      "breakdown": {
+       "endpoint_wait": 153.8,
+       "spec_lead": 93.7,
+       "llm_first_token_rel_eou": 90.7,
+       "first_chunk_ready_rel_eou": 158.3,
+       "first_tts_done_rel_eou": 223.9,
+       "first_audio_sent_rel_eou": 224.1
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 36.4,
+      "ttfab_client_ms": 434.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 13,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 430.1,
+      "breakdown": {
+       "endpoint_wait": 145.9,
+       "spec_lead": 54.5,
+       "llm_first_token_rel_eou": 128.3,
+       "first_chunk_ready_rel_eou": 194.4,
+       "first_tts_done_rel_eou": 284.0,
+       "first_audio_sent_rel_eou": 284.2
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 458.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 15,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 377.7,
+      "breakdown": {
+       "endpoint_wait": 159.8,
+       "spec_lead": 91.5,
+       "llm_first_token_rel_eou": 91.8,
+       "first_chunk_ready_rel_eou": 159.8,
+       "first_tts_done_rel_eou": 217.7,
+       "first_audio_sent_rel_eou": 217.9
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 0.8,
+      "ttfab_client_ms": 398.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 16,
+      "heard_as": "held me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 406.8,
+      "breakdown": {
+       "endpoint_wait": 154.7,
+       "spec_lead": 72.9,
+       "llm_first_token_rel_eou": 109.7,
+       "first_chunk_ready_rel_eou": 177.3,
+       "first_tts_done_rel_eou": 251.9,
+       "first_audio_sent_rel_eou": 252.1
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 69.7,
+      "ttfab_client_ms": 497.0,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 18,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 396.7,
+      "breakdown": {
+       "endpoint_wait": 154.5,
+       "spec_lead": 72.9,
+       "llm_first_token_rel_eou": 110.2,
+       "first_chunk_ready_rel_eou": 175.9,
+       "first_tts_done_rel_eou": 242.0,
+       "first_audio_sent_rel_eou": 242.2
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 88.0,
+      "ttfab_client_ms": 505.2,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 11,
+      "server_detect_ms": 32.3,
+      "server_cancel_ms": 32.4,
+      "client_ms": 100.3,
+      "vad_onset_error_ms": 46.0,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 16,
+      "server_detect_ms": 13.9,
+      "server_cancel_ms": 14.0,
+      "client_ms": 26.9,
+      "vad_onset_error_ms": -7.6,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1100,
+     "frames_dropped": 0,
+     "frames_gated": 1079,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.967,
+     "keyframe_ms_avg": 5.258,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 144
+   }
+  ],
+  "env": {},
+  "sim": {}
+ },
+ "no_speculation": {
+  "summary": {
+   "runs": 2,
+   "turns": 22,
+   "turns_answered": 22,
+   "ttfab_client_ms": {
+    "p50": 673.9,
+    "p90": 807.3,
+    "p99": 872.0,
+    "mean": 675.2,
+    "under_500_pct": 0.0
+   },
+   "ttfab_server_ms": {
+    "p50": 614.4,
+    "p90": 775.8
+   },
+   "vad_end_lag_ms_p50": 46.8,
+   "stage_p50_ms": {
+    "endpoint_wait": 291.6,
+    "llm_first_token_rel_eou": 182.1,
+    "first_chunk_ready_rel_eou": 249.9,
+    "first_tts_done_rel_eou": 315.0,
+    "first_audio_sent_rel_eou": 315.2
+   },
+   "spec_hit_rate": 0.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.773,
+   "image_tokens_mean": 323.5,
+   "bargein": {
+    "intended": 4,
+    "all_events": 5,
+    "client_ms_p50": 89.5,
+    "client_ms_max": 133.9,
+    "client_ms_all": [
+     133.8,
+     32.8,
+     133.9,
+     45.1
+    ],
+    "server_cancel_ms_p50": 29.6,
+    "vad_onset_error_ms_p50": 38.1
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1098,
+    "frames_dropped": 0,
+    "frames_gated": 1077,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 0.96,
+    "keyframe_ms_avg": 5.393,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 1,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 643.2,
+      "breakdown": {
+       "endpoint_wait": 317.1,
+       "llm_first_token_rel_eou": 181.5,
+       "first_chunk_ready_rel_eou": 250.0,
+       "first_tts_done_rel_eou": 325.8,
+       "first_audio_sent_rel_eou": 326.1
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 29.5,
+      "ttfab_client_ms": 693.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 2,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": true,
+      "spec_hit": false,
+      "ttfab_server_ms": 593.6,
+      "breakdown": {
+       "endpoint_wait": 291.4,
+       "llm_first_token_rel_eou": 183.6,
+       "first_chunk_ready_rel_eou": 250.3,
+       "first_tts_done_rel_eou": 302.1,
+       "first_audio_sent_rel_eou": 302.3
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 45.1,
+      "ttfab_client_ms": 659.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 3,
+      "heard_as": "what color is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 516.7,
+      "breakdown": {
+       "endpoint_wait": 204.9,
+       "llm_first_token_rel_eou": 181.5,
+       "first_chunk_ready_rel_eou": 248.6,
+       "first_tts_done_rel_eou": 311.5,
+       "first_audio_sent_rel_eou": 311.7
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 71.0,
+      "ttfab_client_ms": 608.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 4,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 646.1,
+      "breakdown": {
+       "endpoint_wait": 326.5,
+       "llm_first_token_rel_eou": 181.9,
+       "first_chunk_ready_rel_eou": 249.7,
+       "first_tts_done_rel_eou": 319.3,
+       "first_audio_sent_rel_eou": 319.6
+      },
+      "image_tokens": 276,
+      "vad_end_lag_ms": 57.2,
+      "ttfab_client_ms": 723.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 5,
+      "heard_as": "where is the blue square",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 528.6,
+      "breakdown": {
+       "endpoint_wait": 196.3,
+       "llm_first_token_rel_eou": 184.5,
+       "first_chunk_ready_rel_eou": 251.5,
+       "first_tts_done_rel_eou": 332.0,
+       "first_audio_sent_rel_eou": 332.3
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 542.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 6,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": false,
+      "ttfab_server_ms": 508.7,
+      "breakdown": {
+       "endpoint_wait": 193.2,
+       "llm_first_token_rel_eou": 182.8,
+       "first_chunk_ready_rel_eou": 250.2,
+       "first_tts_done_rel_eou": 315.4,
+       "first_audio_sent_rel_eou": 315.6
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.7,
+      "ttfab_client_ms": 577.9,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 7,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 512.0,
+      "breakdown": {
+       "endpoint_wait": 209.2,
+       "llm_first_token_rel_eou": 182.5,
+       "first_chunk_ready_rel_eou": 249.4,
+       "first_tts_done_rel_eou": 302.7,
+       "first_audio_sent_rel_eou": 302.9
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 73.9,
+      "ttfab_client_ms": 606.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 8,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 777.4,
+      "breakdown": {
+       "endpoint_wait": 452.5,
+       "llm_first_token_rel_eou": 181.8,
+       "first_chunk_ready_rel_eou": 250.4,
+       "first_tts_done_rel_eou": 324.7,
+       "first_audio_sent_rel_eou": 324.9
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 800.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 9,
+      "heard_as": "what shape is the yellow objec",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 503.7,
+      "breakdown": {
+       "endpoint_wait": 192.1,
+       "llm_first_token_rel_eou": 183.2,
+       "first_chunk_ready_rel_eou": 251.8,
+       "first_tts_done_rel_eou": 311.5,
+       "first_audio_sent_rel_eou": 311.6
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 33.6,
+      "ttfab_client_ms": 557.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 10,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": false,
+      "ttfab_server_ms": 761.2,
+      "breakdown": {
+       "endpoint_wait": 457.2,
+       "llm_first_token_rel_eou": 182.0,
+       "first_chunk_ready_rel_eou": 249.9,
+       "first_tts_done_rel_eou": 303.8,
+       "first_audio_sent_rel_eou": 304.0
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 66.3,
+      "ttfab_client_ms": 848.0,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 11,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 708.0,
+      "breakdown": {
+       "endpoint_wait": 393.2,
+       "llm_first_token_rel_eou": 181.5,
+       "first_chunk_ready_rel_eou": 248.5,
+       "first_tts_done_rel_eou": 314.6,
+       "first_audio_sent_rel_eou": 314.8
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 54.6,
+      "ttfab_client_ms": 783.1,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 2,
+      "server_detect_ms": 14.7,
+      "server_cancel_ms": 14.8,
+      "client_ms": null,
+      "vad_onset_error_ms": null,
+      "heard": "I can see three objects: a red circle, a green triangle, a blue square."
+     },
+     {
+      "turn_id": 6,
+      "server_detect_ms": 31.2,
+      "server_cancel_ms": 31.3,
+      "client_ms": 133.8,
+      "vad_onset_error_ms": 82.0,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 10,
+      "server_detect_ms": 22.5,
+      "server_cancel_ms": 22.6,
+      "client_ms": 32.8,
+      "vad_onset_error_ms": -10.4,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1099,
+     "frames_dropped": 0,
+     "frames_gated": 1078,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.955,
+     "keyframe_ms_avg": 4.882,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 141
+   },
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 1,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 635.2,
+      "breakdown": {
+       "endpoint_wait": 291.9,
+       "llm_first_token_rel_eou": 182.5,
+       "first_chunk_ready_rel_eou": 250.0,
+       "first_tts_done_rel_eou": 343.0,
+       "first_audio_sent_rel_eou": 343.3
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 57.3,
+      "ttfab_client_ms": 715.3,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 2,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 653.4,
+      "breakdown": {
+       "endpoint_wait": 340.7,
+       "llm_first_token_rel_eou": 181.7,
+       "first_chunk_ready_rel_eou": 249.7,
+       "first_tts_done_rel_eou": 312.4,
+       "first_audio_sent_rel_eou": 312.6
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 14.7,
+      "ttfab_client_ms": 688.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 3,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 535.1,
+      "breakdown": {
+       "endpoint_wait": 195.7,
+       "llm_first_token_rel_eou": 182.1,
+       "first_chunk_ready_rel_eou": 248.7,
+       "first_tts_done_rel_eou": 339.2,
+       "first_audio_sent_rel_eou": 339.4
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 39.0,
+      "ttfab_client_ms": 594.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 4,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 667.7,
+      "breakdown": {
+       "endpoint_wait": 357.2,
+       "llm_first_token_rel_eou": 182.2,
+       "first_chunk_ready_rel_eou": 249.1,
+       "first_tts_done_rel_eou": 310.3,
+       "first_audio_sent_rel_eou": 310.5
+      },
+      "image_tokens": 276,
+      "vad_end_lag_ms": 24.9,
+      "ttfab_client_ms": 713.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 5,
+      "heard_as": "where is the blue square",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 511.8,
+      "breakdown": {
+       "endpoint_wait": 199.5,
+       "llm_first_token_rel_eou": 182.0,
+       "first_chunk_ready_rel_eou": 249.7,
+       "first_tts_done_rel_eou": 312.0,
+       "first_audio_sent_rel_eou": 312.2
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 526.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 6,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": false,
+      "ttfab_server_ms": 509.9,
+      "breakdown": {
+       "endpoint_wait": 183.6,
+       "llm_first_token_rel_eou": 182.1,
+       "first_chunk_ready_rel_eou": 251.0,
+       "first_tts_done_rel_eou": 326.1,
+       "first_audio_sent_rel_eou": 326.3
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.4,
+      "ttfab_client_ms": 579.1,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 7,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 509.7,
+      "breakdown": {
+       "endpoint_wait": 200.4,
+       "llm_first_token_rel_eou": 181.8,
+       "first_chunk_ready_rel_eou": 248.7,
+       "first_tts_done_rel_eou": 309.1,
+       "first_audio_sent_rel_eou": 309.3
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 72.3,
+      "ttfab_client_ms": 602.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 8,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 783.5,
+      "breakdown": {
+       "endpoint_wait": 447.5,
+       "llm_first_token_rel_eou": 181.5,
+       "first_chunk_ready_rel_eou": 250.7,
+       "first_tts_done_rel_eou": 335.7,
+       "first_audio_sent_rel_eou": 336.0
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 808.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 9,
+      "heard_as": "what shape is the yellow objec",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 544.4,
+      "breakdown": {
+       "endpoint_wait": 205.5,
+       "llm_first_token_rel_eou": 182.3,
+       "first_chunk_ready_rel_eou": 249.9,
+       "first_tts_done_rel_eou": 338.7,
+       "first_audio_sent_rel_eou": 338.9
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 0.8,
+      "ttfab_client_ms": 565.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 10,
+      "heard_as": "pound me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": false,
+      "ttfab_server_ms": 788.6,
+      "breakdown": {
+       "endpoint_wait": 461.6,
+       "llm_first_token_rel_eou": 182.7,
+       "first_chunk_ready_rel_eou": 250.5,
+       "first_tts_done_rel_eou": 326.9,
+       "first_audio_sent_rel_eou": 327.0
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 69.3,
+      "ttfab_client_ms": 878.4,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 11,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": false,
+      "ttfab_server_ms": 670.3,
+      "breakdown": {
+       "endpoint_wait": 357.9,
+       "llm_first_token_rel_eou": 182.1,
+       "first_chunk_ready_rel_eou": 248.3,
+       "first_tts_done_rel_eou": 312.2,
+       "first_audio_sent_rel_eou": 312.4
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 91.7,
+      "ttfab_client_ms": 782.4,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 6,
+      "server_detect_ms": 31.7,
+      "server_cancel_ms": 31.8,
+      "client_ms": 133.9,
+      "vad_onset_error_ms": 81.4,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 10,
+      "server_detect_ms": 29.5,
+      "server_cancel_ms": 29.6,
+      "client_ms": 45.1,
+      "vad_onset_error_ms": -5.2,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1098,
+     "frames_dropped": 0,
+     "frames_gated": 1077,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.96,
+     "keyframe_ms_avg": 5.393,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 140
+   }
+  ],
+  "env": {
+   "RTMM_SPECULATIVE_MS": "100000"
+  },
+  "sim": {}
+ },
+ "ttft_100": {
+  "summary": {
+   "runs": 1,
+   "turns": 11,
+   "turns_answered": 11,
+   "ttfab_client_ms": {
+    "p50": 392.8,
+    "p90": 424.7,
+    "p99": 425.5,
+    "mean": 387.7,
+    "under_500_pct": 100.0
+   },
+   "ttfab_server_ms": {
+    "p50": 320.0,
+    "p90": 339.6
+   },
+   "vad_end_lag_ms_p50": 48.5,
+   "stage_p50_ms": {
+    "endpoint_wait": 146.0,
+    "llm_first_token_rel_eou": 28.1,
+    "first_chunk_ready_rel_eou": 94.6,
+    "first_tts_done_rel_eou": 167.7,
+    "first_audio_sent_rel_eou": 167.9
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.727,
+   "image_tokens_mean": 323.5,
+   "bargein": {
+    "intended": 2,
+    "all_events": 2,
+    "client_ms_p50": 92.6,
+    "client_ms_max": 134.2,
+    "client_ms_all": [
+     134.2,
+     51.0
+    ],
+    "server_cancel_ms_p50": 20.2,
+    "vad_onset_error_ms_p50": 51.9
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1099,
+    "frames_dropped": 0,
+    "frames_gated": 1078,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 1.003,
+    "keyframe_ms_avg": 6.172,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 316.0,
+      "breakdown": {
+       "endpoint_wait": 157.6,
+       "spec_lead": 91.1,
+       "llm_first_token_rel_eou": 10.4,
+       "first_chunk_ready_rel_eou": 78.3,
+       "first_tts_done_rel_eou": 158.1,
+       "first_audio_sent_rel_eou": 158.4
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 23.4,
+      "ttfab_client_ms": 360.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 328.7,
+      "breakdown": {
+       "endpoint_wait": 145.7,
+       "spec_lead": 73.4,
+       "llm_first_token_rel_eou": 32.5,
+       "first_chunk_ready_rel_eou": 100.6,
+       "first_tts_done_rel_eou": 182.6,
+       "first_audio_sent_rel_eou": 183.0
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 46.3,
+      "ttfab_client_ms": 395.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 8,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 331.6,
+      "breakdown": {
+       "endpoint_wait": 139.7,
+       "spec_lead": 61.8,
+       "llm_first_token_rel_eou": 39.6,
+       "first_chunk_ready_rel_eou": 106.6,
+       "first_tts_done_rel_eou": 191.6,
+       "first_audio_sent_rel_eou": 191.8
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 72.6,
+      "ttfab_client_ms": 424.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 9,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 339.6,
+      "breakdown": {
+       "endpoint_wait": 148.5,
+       "spec_lead": 61.8,
+       "llm_first_token_rel_eou": 40.6,
+       "first_chunk_ready_rel_eou": 108.1,
+       "first_tts_done_rel_eou": 190.8,
+       "first_audio_sent_rel_eou": 191.1
+      },
+      "image_tokens": 276,
+      "vad_end_lag_ms": 58.9,
+      "ttfab_client_ms": 419.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 10,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 313.2,
+      "breakdown": {
+       "endpoint_wait": 149.1,
+       "spec_lead": 74.8,
+       "llm_first_token_rel_eou": 28.1,
+       "first_chunk_ready_rel_eou": 94.4,
+       "first_tts_done_rel_eou": 163.9,
+       "first_audio_sent_rel_eou": 164.1
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 327.3,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 12,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 307.1,
+      "breakdown": {
+       "endpoint_wait": 143.1,
+       "spec_lead": 53.5,
+       "llm_first_token_rel_eou": 48.1,
+       "first_chunk_ready_rel_eou": 114.7,
+       "first_tts_done_rel_eou": 163.8,
+       "first_audio_sent_rel_eou": 164.0
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.5,
+      "ttfab_client_ms": 376.0,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 14,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 320.0,
+      "breakdown": {
+       "endpoint_wait": 146.5,
+       "spec_lead": 76.9,
+       "llm_first_token_rel_eou": 25.0,
+       "first_chunk_ready_rel_eou": 92.8,
+       "first_tts_done_rel_eou": 173.2,
+       "first_audio_sent_rel_eou": 173.5
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 85.0,
+      "ttfab_client_ms": 425.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 15,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 356.4,
+      "breakdown": {
+       "endpoint_wait": 146.0,
+       "spec_lead": 42.1,
+       "llm_first_token_rel_eou": 59.5,
+       "first_chunk_ready_rel_eou": 126.4,
+       "first_tts_done_rel_eou": 210.2,
+       "first_audio_sent_rel_eou": 210.4
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 379.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 17,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 297.3,
+      "breakdown": {
+       "endpoint_wait": 145.4,
+       "spec_lead": 77.7,
+       "llm_first_token_rel_eou": 23.7,
+       "first_chunk_ready_rel_eou": 90.5,
+       "first_tts_done_rel_eou": 151.7,
+       "first_audio_sent_rel_eou": 151.9
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 33.8,
+      "ttfab_client_ms": 351.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 18,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 321.8,
+      "breakdown": {
+       "endpoint_wait": 153.9,
+       "spec_lead": 76.6,
+       "llm_first_token_rel_eou": 25.2,
+       "first_chunk_ready_rel_eou": 93.0,
+       "first_tts_done_rel_eou": 167.7,
+       "first_audio_sent_rel_eou": 167.9
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 70.0,
+      "ttfab_client_ms": 412.2,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 20,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 295.7,
+      "breakdown": {
+       "endpoint_wait": 145.7,
+       "spec_lead": 75.2,
+       "llm_first_token_rel_eou": 26.6,
+       "first_chunk_ready_rel_eou": 94.6,
+       "first_tts_done_rel_eou": 149.8,
+       "first_audio_sent_rel_eou": 150.0
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 76.8,
+      "ttfab_client_ms": 392.8,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 12,
+      "server_detect_ms": 21.8,
+      "server_cancel_ms": 21.9,
+      "client_ms": 134.2,
+      "vad_onset_error_ms": 91.8,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 18,
+      "server_detect_ms": 18.4,
+      "server_cancel_ms": 18.6,
+      "client_ms": 51.0,
+      "vad_onset_error_ms": 12.0,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1099,
+     "frames_dropped": 0,
+     "frames_gated": 1078,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 1.003,
+     "keyframe_ms_avg": 6.172,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 148
+   }
+  ],
+  "env": {
+   "RTMM_MOCK_TTFT_MS": "100"
+  },
+  "sim": {}
+ },
+ "ttft_250": {
+  "summary": {
+   "runs": 1,
+   "turns": 11,
+   "turns_answered": 11,
+   "ttfab_client_ms": {
+    "p50": 543.9,
+    "p90": 550.3,
+    "p99": 586.9,
+    "mean": 537.7,
+    "under_500_pct": 9.1
+   },
+   "ttfab_server_ms": {
+    "p50": 465.9,
+    "p90": 487.1
+   },
+   "vad_end_lag_ms_p50": 49.1,
+   "stage_p50_ms": {
+    "endpoint_wait": 146.3,
+    "llm_first_token_rel_eou": 183.8,
+    "first_chunk_ready_rel_eou": 251.4,
+    "first_tts_done_rel_eou": 322.9,
+    "first_audio_sent_rel_eou": 323.2
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.818,
+   "image_tokens_mean": 338.7,
+   "bargein": {
+    "intended": 2,
+    "all_events": 3,
+    "client_ms_p50": 95.8,
+    "client_ms_max": 137.3,
+    "client_ms_all": [
+     137.3,
+     54.2
+    ],
+    "server_cancel_ms_p50": 24.2,
+    "vad_onset_error_ms_p50": 47.8
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1101,
+    "frames_dropped": 0,
+    "frames_gated": 1080,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 0.953,
+    "keyframe_ms_avg": 5.991,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 492.4,
+      "breakdown": {
+       "endpoint_wait": 157.7,
+       "spec_lead": 92.5,
+       "llm_first_token_rel_eou": 158.6,
+       "first_chunk_ready_rel_eou": 226.1,
+       "first_tts_done_rel_eou": 334.4,
+       "first_audio_sent_rel_eou": 334.7
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 24.7,
+      "ttfab_client_ms": 537.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 480.7,
+      "breakdown": {
+       "endpoint_wait": 145.5,
+       "spec_lead": 62.6,
+       "llm_first_token_rel_eou": 189.2,
+       "first_chunk_ready_rel_eou": 257.3,
+       "first_tts_done_rel_eou": 335.1,
+       "first_audio_sent_rel_eou": 335.2
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 47.6,
+      "ttfab_client_ms": 550.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 8,
+      "heard_as": "what color is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 452.1,
+      "breakdown": {
+       "endpoint_wait": 140.0,
+       "spec_lead": 71.5,
+       "llm_first_token_rel_eou": 180.1,
+       "first_chunk_ready_rel_eou": 247.9,
+       "first_tts_done_rel_eou": 311.8,
+       "first_audio_sent_rel_eou": 312.1
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 71.2,
+      "ttfab_client_ms": 543.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 9,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 465.9,
+      "breakdown": {
+       "endpoint_wait": 149.3,
+       "spec_lead": 68.1,
+       "llm_first_token_rel_eou": 185.2,
+       "first_chunk_ready_rel_eou": 252.8,
+       "first_tts_done_rel_eou": 316.4,
+       "first_audio_sent_rel_eou": 316.6
+      },
+      "image_tokens": 444,
+      "vad_end_lag_ms": 57.7,
+      "ttfab_client_ms": 544.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 10,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 483.4,
+      "breakdown": {
+       "endpoint_wait": 150.4,
+       "spec_lead": 68.4,
+       "llm_first_token_rel_eou": 183.8,
+       "first_chunk_ready_rel_eou": 252.7,
+       "first_tts_done_rel_eou": 332.8,
+       "first_audio_sent_rel_eou": 333.0
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 497.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 12,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 465.0,
+      "breakdown": {
+       "endpoint_wait": 141.8,
+       "spec_lead": 48.8,
+       "llm_first_token_rel_eou": 203.0,
+       "first_chunk_ready_rel_eou": 270.2,
+       "first_tts_done_rel_eou": 322.9,
+       "first_audio_sent_rel_eou": 323.2
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 49.1,
+      "ttfab_client_ms": 534.5,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 14,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 440.9,
+      "breakdown": {
+       "endpoint_wait": 145.2,
+       "spec_lead": 73.4,
+       "llm_first_token_rel_eou": 178.2,
+       "first_chunk_ready_rel_eou": 244.5,
+       "first_tts_done_rel_eou": 295.5,
+       "first_audio_sent_rel_eou": 295.7
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 84.6,
+      "ttfab_client_ms": 545.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 15,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 487.1,
+      "breakdown": {
+       "endpoint_wait": 146.3,
+       "spec_lead": 50.2,
+       "llm_first_token_rel_eou": 202.6,
+       "first_chunk_ready_rel_eou": 270.6,
+       "first_tts_done_rel_eou": 340.6,
+       "first_audio_sent_rel_eou": 340.8
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 510.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 17,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 456.2,
+      "breakdown": {
+       "endpoint_wait": 145.4,
+       "spec_lead": 67.3,
+       "llm_first_token_rel_eou": 183.9,
+       "first_chunk_ready_rel_eou": 251.4,
+       "first_tts_done_rel_eou": 310.4,
+       "first_audio_sent_rel_eou": 310.8
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 32.4,
+      "ttfab_client_ms": 509.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 18,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 459.5,
+      "breakdown": {
+       "endpoint_wait": 153.0,
+       "spec_lead": 73.9,
+       "llm_first_token_rel_eou": 178.6,
+       "first_chunk_ready_rel_eou": 246.3,
+       "first_tts_done_rel_eou": 306.3,
+       "first_audio_sent_rel_eou": 306.5
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 69.9,
+      "ttfab_client_ms": 550.3,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 20,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 471.0,
+      "breakdown": {
+       "endpoint_wait": 147.6,
+       "spec_lead": 69.6,
+       "llm_first_token_rel_eou": 182.2,
+       "first_chunk_ready_rel_eou": 251.4,
+       "first_tts_done_rel_eou": 323.3,
+       "first_audio_sent_rel_eou": 323.5
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 99.4,
+      "ttfab_client_ms": 591.0,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 5,
+      "server_detect_ms": 14.3,
+      "server_cancel_ms": 15.4,
+      "client_ms": null,
+      "vad_onset_error_ms": null,
+      "heard": "I can see three objects: a red circle, a green triangle, a blue square."
+     },
+     {
+      "turn_id": 12,
+      "server_detect_ms": 23.9,
+      "server_cancel_ms": 24.2,
+      "client_ms": 137.3,
+      "vad_onset_error_ms": 92.9,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 18,
+      "server_detect_ms": 30.9,
+      "server_cancel_ms": 31.0,
+      "client_ms": 54.2,
+      "vad_onset_error_ms": 2.7,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1101,
+     "frames_dropped": 0,
+     "frames_gated": 1080,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.953,
+     "keyframe_ms_avg": 5.991,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 149
+   }
+  ],
+  "env": {
+   "RTMM_MOCK_TTFT_MS": "250"
+  },
+  "sim": {}
+ },
+ "ttft_350": {
+  "summary": {
+   "runs": 1,
+   "turns": 11,
+   "turns_answered": 11,
+   "ttfab_client_ms": {
+    "p50": 638.4,
+    "p90": 659.3,
+    "p99": 685.7,
+    "mean": 631.9,
+    "under_500_pct": 0.0
+   },
+   "ttfab_server_ms": {
+    "p50": 556.3,
+    "p90": 583.2
+   },
+   "vad_end_lag_ms_p50": 48.3,
+   "stage_p50_ms": {
+    "endpoint_wait": 145.6,
+    "llm_first_token_rel_eou": 279.1,
+    "first_chunk_ready_rel_eou": 347.6,
+    "first_tts_done_rel_eou": 409.4,
+    "first_audio_sent_rel_eou": 409.6
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.818,
+   "image_tokens_mean": 338.7,
+   "bargein": {
+    "intended": 2,
+    "all_events": 3,
+    "client_ms_p50": 52.5,
+    "client_ms_max": 75.6,
+    "client_ms_all": [
+     75.6,
+     29.4
+    ],
+    "server_cancel_ms_p50": 13.1,
+    "vad_onset_error_ms_p50": 15.8
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1099,
+    "frames_dropped": 0,
+    "frames_gated": 1078,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 0.939,
+    "keyframe_ms_avg": 5.49,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 550.6,
+      "breakdown": {
+       "endpoint_wait": 151.6,
+       "spec_lead": 88.5,
+       "llm_first_token_rel_eou": 263.3,
+       "first_chunk_ready_rel_eou": 331.3,
+       "first_tts_done_rel_eou": 398.8,
+       "first_audio_sent_rel_eou": 399.0
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 29.0,
+      "ttfab_client_ms": 601.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 575.7,
+      "breakdown": {
+       "endpoint_wait": 143.4,
+       "spec_lead": 65.1,
+       "llm_first_token_rel_eou": 286.4,
+       "first_chunk_ready_rel_eou": 354.4,
+       "first_tts_done_rel_eou": 432.0,
+       "first_audio_sent_rel_eou": 432.3
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 48.3,
+      "ttfab_client_ms": 644.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 8,
+      "heard_as": "what color is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 548.3,
+      "breakdown": {
+       "endpoint_wait": 142.1,
+       "spec_lead": 68.5,
+       "llm_first_token_rel_eou": 283.2,
+       "first_chunk_ready_rel_eou": 349.3,
+       "first_tts_done_rel_eou": 406.0,
+       "first_audio_sent_rel_eou": 406.2
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 69.6,
+      "ttfab_client_ms": 638.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 9,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 553.1,
+      "breakdown": {
+       "endpoint_wait": 150.2,
+       "spec_lead": 74.0,
+       "llm_first_token_rel_eou": 278.8,
+       "first_chunk_ready_rel_eou": 346.4,
+       "first_tts_done_rel_eou": 402.8,
+       "first_audio_sent_rel_eou": 403.0
+      },
+      "image_tokens": 444,
+      "vad_end_lag_ms": 57.5,
+      "ttfab_client_ms": 631.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 10,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 556.3,
+      "breakdown": {
+       "endpoint_wait": 149.7,
+       "spec_lead": 74.3,
+       "llm_first_token_rel_eou": 278.4,
+       "first_chunk_ready_rel_eou": 344.6,
+       "first_tts_done_rel_eou": 406.4,
+       "first_audio_sent_rel_eou": 406.6
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 570.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 12,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 583.2,
+      "breakdown": {
+       "endpoint_wait": 140.6,
+       "spec_lead": 52.4,
+       "llm_first_token_rel_eou": 299.2,
+       "first_chunk_ready_rel_eou": 366.4,
+       "first_tts_done_rel_eou": 442.4,
+       "first_audio_sent_rel_eou": 442.6
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 49.0,
+      "ttfab_client_ms": 654.5,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 13,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 553.5,
+      "breakdown": {
+       "endpoint_wait": 142.4,
+       "spec_lead": 72.1,
+       "llm_first_token_rel_eou": 279.1,
+       "first_chunk_ready_rel_eou": 347.2,
+       "first_tts_done_rel_eou": 410.9,
+       "first_audio_sent_rel_eou": 411.1
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 28.6,
+      "ttfab_client_ms": 602.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 630.9,
+      "breakdown": {
+       "endpoint_wait": 145.6,
+       "spec_lead": 46.3,
+       "llm_first_token_rel_eou": 310.2,
+       "first_chunk_ready_rel_eou": 378.6,
+       "first_tts_done_rel_eou": 485.0,
+       "first_audio_sent_rel_eou": 485.2
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 659.3,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 16,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 552.4,
+      "breakdown": {
+       "endpoint_wait": 145.0,
+       "spec_lead": 74.6,
+       "llm_first_token_rel_eou": 277.7,
+       "first_chunk_ready_rel_eou": 345.0,
+       "first_tts_done_rel_eou": 407.2,
+       "first_audio_sent_rel_eou": 407.4
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 33.4,
+      "ttfab_client_ms": 606.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 17,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 564.9,
+      "breakdown": {
+       "endpoint_wait": 155.2,
+       "spec_lead": 73.6,
+       "llm_first_token_rel_eou": 278.5,
+       "first_chunk_ready_rel_eou": 347.6,
+       "first_tts_done_rel_eou": 409.4,
+       "first_audio_sent_rel_eou": 409.6
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 68.3,
+      "ttfab_client_ms": 653.7,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 19,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 577.5,
+      "breakdown": {
+       "endpoint_wait": 150.5,
+       "spec_lead": 68.0,
+       "llm_first_token_rel_eou": 284.0,
+       "first_chunk_ready_rel_eou": 351.6,
+       "first_tts_done_rel_eou": 426.8,
+       "first_audio_sent_rel_eou": 427.0
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 90.6,
+      "ttfab_client_ms": 688.6,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 5,
+      "server_detect_ms": 12.8,
+      "server_cancel_ms": 12.9,
+      "client_ms": null,
+      "vad_onset_error_ms": null,
+      "heard": "I can see three objects: a red circle, a green triangle, a blue square."
+     },
+     {
+      "turn_id": 12,
+      "server_detect_ms": 17.7,
+      "server_cancel_ms": 17.7,
+      "client_ms": 75.6,
+      "vad_onset_error_ms": 37.4,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 17,
+      "server_detect_ms": 13.0,
+      "server_cancel_ms": 13.1,
+      "client_ms": 29.4,
+      "vad_onset_error_ms": -5.7,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1099,
+     "frames_dropped": 0,
+     "frames_gated": 1078,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.939,
+     "keyframe_ms_avg": 5.49,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 147
+   }
+  ],
+  "env": {
+   "RTMM_MOCK_TTFT_MS": "350"
+  },
+  "sim": {}
+ },
+ "ollama_sim_prewarm": {
+  "summary": {
+   "runs": 2,
+   "turns": 22,
+   "turns_answered": 22,
+   "ttfab_client_ms": {
+    "p50": 362.2,
+    "p90": 390.7,
+    "p99": 407.8,
+    "mean": 354.6,
+    "under_500_pct": 100.0
+   },
+   "ttfab_server_ms": {
+    "p50": 290.8,
+    "p90": 313.0
+   },
+   "vad_end_lag_ms_p50": 46.2,
+   "stage_p50_ms": {
+    "endpoint_wait": 148.2,
+    "llm_first_token_rel_eou": 8.8,
+    "first_chunk_ready_rel_eou": 75.5,
+    "first_tts_done_rel_eou": 142.6,
+    "first_audio_sent_rel_eou": 142.8
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.727,
+   "image_tokens_mean": 279.3,
+   "bargein": {
+    "intended": 4,
+    "all_events": 4,
+    "client_ms_p50": 107.5,
+    "client_ms_max": 161.8,
+    "client_ms_all": [
+     159.0,
+     26.8,
+     161.8,
+     55.9
+    ],
+    "server_cancel_ms_p50": 26.9,
+    "vad_onset_error_ms_p50": 55.8
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1100,
+    "frames_dropped": 0,
+    "frames_gated": 1079,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 0.967,
+    "keyframe_ms_avg": 5.413,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 274.8,
+      "breakdown": {
+       "endpoint_wait": 156.2,
+       "spec_lead": 91.2,
+       "llm_first_token_rel_eou": -14.6,
+       "first_chunk_ready_rel_eou": 52.4,
+       "first_tts_done_rel_eou": 118.4,
+       "first_audio_sent_rel_eou": 118.6
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 24.4,
+      "ttfab_client_ms": 320.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 303.8,
+      "breakdown": {
+       "endpoint_wait": 145.3,
+       "spec_lead": 65.2,
+       "llm_first_token_rel_eou": 16.0,
+       "first_chunk_ready_rel_eou": 83.0,
+       "first_tts_done_rel_eou": 158.3,
+       "first_audio_sent_rel_eou": 158.5
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 47.6,
+      "ttfab_client_ms": 372.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 8,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 299.7,
+      "breakdown": {
+       "endpoint_wait": 141.4,
+       "spec_lead": 69.2,
+       "llm_first_token_rel_eou": 9.1,
+       "first_chunk_ready_rel_eou": 76.2,
+       "first_tts_done_rel_eou": 158.1,
+       "first_audio_sent_rel_eou": 158.3
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 70.7,
+      "ttfab_client_ms": 391.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 9,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 308.9,
+      "breakdown": {
+       "endpoint_wait": 151.1,
+       "spec_lead": 71.5,
+       "llm_first_token_rel_eou": 7.1,
+       "first_chunk_ready_rel_eou": 74.2,
+       "first_tts_done_rel_eou": 157.7,
+       "first_audio_sent_rel_eou": 157.9
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 57.6,
+      "ttfab_client_ms": 387.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 10,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 303.0,
+      "breakdown": {
+       "endpoint_wait": 149.6,
+       "spec_lead": 69.7,
+       "llm_first_token_rel_eou": 9.0,
+       "first_chunk_ready_rel_eou": 75.7,
+       "first_tts_done_rel_eou": 153.2,
+       "first_audio_sent_rel_eou": 153.4
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 317.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 12,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 322.9,
+      "breakdown": {
+       "endpoint_wait": 141.2,
+       "spec_lead": 43.8,
+       "llm_first_token_rel_eou": 34.6,
+       "first_chunk_ready_rel_eou": 101.5,
+       "first_tts_done_rel_eou": 181.5,
+       "first_audio_sent_rel_eou": 181.7
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 47.5,
+      "ttfab_client_ms": 394.1,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 13,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 294.5,
+      "breakdown": {
+       "endpoint_wait": 145.9,
+       "spec_lead": 79.4,
+       "llm_first_token_rel_eou": -1.5,
+       "first_chunk_ready_rel_eou": 65.3,
+       "first_tts_done_rel_eou": 148.4,
+       "first_audio_sent_rel_eou": 148.6
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 65.4,
+      "ttfab_client_ms": 381.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 320.1,
+      "breakdown": {
+       "endpoint_wait": 146.8,
+       "spec_lead": 51.9,
+       "llm_first_token_rel_eou": 39.4,
+       "first_chunk_ready_rel_eou": 106.4,
+       "first_tts_done_rel_eou": 173.1,
+       "first_audio_sent_rel_eou": 173.3
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 343.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 16,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 289.7,
+      "breakdown": {
+       "endpoint_wait": 146.6,
+       "spec_lead": 64.6,
+       "llm_first_token_rel_eou": 10.8,
+       "first_chunk_ready_rel_eou": 77.8,
+       "first_tts_done_rel_eou": 142.8,
+       "first_audio_sent_rel_eou": 143.0
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 32.7,
+      "ttfab_client_ms": 343.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 17,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 286.7,
+      "breakdown": {
+       "endpoint_wait": 153.9,
+       "spec_lead": 74.4,
+       "llm_first_token_rel_eou": 2.4,
+       "first_chunk_ready_rel_eou": 69.5,
+       "first_tts_done_rel_eou": 132.6,
+       "first_audio_sent_rel_eou": 132.8
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 69.6,
+      "ttfab_client_ms": 376.9,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 19,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 273.5,
+      "breakdown": {
+       "endpoint_wait": 158.9,
+       "spec_lead": 84.0,
+       "llm_first_token_rel_eou": -6.1,
+       "first_chunk_ready_rel_eou": 60.7,
+       "first_tts_done_rel_eou": 114.4,
+       "first_audio_sent_rel_eou": 114.7
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 80.9,
+      "ttfab_client_ms": 375.1,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 12,
+      "server_detect_ms": 29.8,
+      "server_cancel_ms": 29.9,
+      "client_ms": 159.0,
+      "vad_onset_error_ms": 106.4,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 17,
+      "server_detect_ms": 22.5,
+      "server_cancel_ms": 22.6,
+      "client_ms": 26.8,
+      "vad_onset_error_ms": -16.2,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1100,
+     "frames_dropped": 0,
+     "frames_gated": 1079,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.988,
+     "keyframe_ms_avg": 5.419,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 146
+   },
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 1,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 288.8,
+      "breakdown": {
+       "endpoint_wait": 146.8,
+       "spec_lead": 64.9,
+       "llm_first_token_rel_eou": 9.8,
+       "first_chunk_ready_rel_eou": 76.7,
+       "first_tts_done_rel_eou": 141.8,
+       "first_audio_sent_rel_eou": 142.0
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 58.1,
+      "ttfab_client_ms": 367.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 4,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 248.7,
+      "breakdown": {
+       "endpoint_wait": 157.0,
+       "spec_lead": 97.6,
+       "llm_first_token_rel_eou": -19.3,
+       "first_chunk_ready_rel_eou": 47.4,
+       "first_tts_done_rel_eou": 91.5,
+       "first_audio_sent_rel_eou": 91.6
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 15.7,
+      "ttfab_client_ms": 284.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 6,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 310.4,
+      "breakdown": {
+       "endpoint_wait": 155.0,
+       "spec_lead": 85.7,
+       "llm_first_token_rel_eou": -3.2,
+       "first_chunk_ready_rel_eou": 63.8,
+       "first_tts_done_rel_eou": 155.1,
+       "first_audio_sent_rel_eou": 155.3
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 38.0,
+      "ttfab_client_ms": 368.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 7,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 283.1,
+      "breakdown": {
+       "endpoint_wait": 145.8,
+       "spec_lead": 80.0,
+       "llm_first_token_rel_eou": 1.6,
+       "first_chunk_ready_rel_eou": 71.1,
+       "first_tts_done_rel_eou": 137.1,
+       "first_audio_sent_rel_eou": 137.3
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 26.0,
+      "ttfab_client_ms": 329.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 8,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 287.1,
+      "breakdown": {
+       "endpoint_wait": 150.4,
+       "spec_lead": 74.3,
+       "llm_first_token_rel_eou": 8.5,
+       "first_chunk_ready_rel_eou": 75.2,
+       "first_tts_done_rel_eou": 136.6,
+       "first_audio_sent_rel_eou": 136.7
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 301.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 10,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 281.1,
+      "breakdown": {
+       "endpoint_wait": 141.4,
+       "spec_lead": 55.7,
+       "llm_first_token_rel_eou": 21.9,
+       "first_chunk_ready_rel_eou": 88.9,
+       "first_tts_done_rel_eou": 139.6,
+       "first_audio_sent_rel_eou": 139.7
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 48.8,
+      "ttfab_client_ms": 350.6,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 12,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 291.8,
+      "breakdown": {
+       "endpoint_wait": 151.4,
+       "spec_lead": 71.2,
+       "llm_first_token_rel_eou": 9.4,
+       "first_chunk_ready_rel_eou": 76.4,
+       "first_tts_done_rel_eou": 140.2,
+       "first_audio_sent_rel_eou": 140.4
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 44.9,
+      "ttfab_client_ms": 357.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 13,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 313.3,
+      "breakdown": {
+       "endpoint_wait": 146.5,
+       "spec_lead": 43.1,
+       "llm_first_token_rel_eou": 35.7,
+       "first_chunk_ready_rel_eou": 102.7,
+       "first_tts_done_rel_eou": 166.6,
+       "first_audio_sent_rel_eou": 166.7
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 336.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 15,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 284.5,
+      "breakdown": {
+       "endpoint_wait": 158.6,
+       "spec_lead": 81.2,
+       "llm_first_token_rel_eou": -6.0,
+       "first_chunk_ready_rel_eou": 60.6,
+       "first_tts_done_rel_eou": 125.7,
+       "first_audio_sent_rel_eou": 125.9
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 0.8,
+      "ttfab_client_ms": 305.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 16,
+      "heard_as": "pound me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 298.0,
+      "breakdown": {
+       "endpoint_wait": 154.4,
+       "spec_lead": 62.4,
+       "llm_first_token_rel_eou": 14.7,
+       "first_chunk_ready_rel_eou": 82.0,
+       "first_tts_done_rel_eou": 143.2,
+       "first_audio_sent_rel_eou": 143.5
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 66.8,
+      "ttfab_client_ms": 385.2,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 18,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 286.8,
+      "breakdown": {
+       "endpoint_wait": 144.3,
+       "spec_lead": 74.8,
+       "llm_first_token_rel_eou": 1.5,
+       "first_chunk_ready_rel_eou": 68.6,
+       "first_tts_done_rel_eou": 142.3,
+       "first_audio_sent_rel_eou": 142.5
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 103.2,
+      "ttfab_client_ms": 411.5,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 10,
+      "server_detect_ms": 23.7,
+      "server_cancel_ms": 23.9,
+      "client_ms": 161.8,
+      "vad_onset_error_ms": 117.6,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 16,
+      "server_detect_ms": 30.1,
+      "server_cancel_ms": 30.2,
+      "client_ms": 55.9,
+      "vad_onset_error_ms": 5.1,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1100,
+     "frames_dropped": 0,
+     "frames_gated": 1079,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.967,
+     "keyframe_ms_avg": 5.413,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 144
+   }
+  ],
+  "env": {
+   "RTMM_LLM_BACKEND": "ollama",
+   "RTMM_OLLAMA_URL": "http://127.0.0.1:11500",
+   "_FAKE_OLLAMA": "1"
+  },
+  "sim": {}
+ },
+ "ollama_sim_no_prewarm": {
+  "summary": {
+   "runs": 2,
+   "turns": 22,
+   "turns_answered": 22,
+   "ttfab_client_ms": {
+    "p50": 705.0,
+    "p90": 751.9,
+    "p99": 776.3,
+    "mean": 604.2,
+    "under_500_pct": 31.8
+   },
+   "ttfab_server_ms": {
+    "p50": 659.0,
+    "p90": 693.1
+   },
+   "vad_end_lag_ms_p50": 47.4,
+   "stage_p50_ms": {
+    "endpoint_wait": 149.6,
+    "llm_first_token_rel_eou": 375.2,
+    "first_chunk_ready_rel_eou": 442.4,
+    "first_tts_done_rel_eou": 511.6,
+    "first_audio_sent_rel_eou": 511.8
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.727,
+   "image_tokens_mean": 279.3,
+   "bargein": {
+    "intended": 4,
+    "all_events": 4,
+    "client_ms_p50": 57.3,
+    "client_ms_max": 150.4,
+    "client_ms_all": [
+     150.4,
+     21.9,
+     86.0,
+     28.6
+    ],
+    "server_cancel_ms_p50": 21.5,
+    "vad_onset_error_ms_p50": 14.5
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1099,
+    "frames_dropped": 0,
+    "frames_gated": 1078,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 0.989,
+    "keyframe_ms_avg": 5.224,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 478.6,
+      "breakdown": {
+       "endpoint_wait": 152.2,
+       "spec_lead": 96.6,
+       "llm_first_token_rel_eou": 182.9,
+       "first_chunk_ready_rel_eou": 251.1,
+       "first_tts_done_rel_eou": 326.2,
+       "first_audio_sent_rel_eou": 326.4
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 31.0,
+      "ttfab_client_ms": 530.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 312.0,
+      "breakdown": {
+       "endpoint_wait": 147.1,
+       "spec_lead": 63.4,
+       "llm_first_token_rel_eou": 21.1,
+       "first_chunk_ready_rel_eou": 88.0,
+       "first_tts_done_rel_eou": 164.6,
+       "first_audio_sent_rel_eou": 164.9
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 46.1,
+      "ttfab_client_ms": 378.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 8,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 325.6,
+      "breakdown": {
+       "endpoint_wait": 142.1,
+       "spec_lead": 71.7,
+       "llm_first_token_rel_eou": 7.4,
+       "first_chunk_ready_rel_eou": 74.2,
+       "first_tts_done_rel_eou": 183.3,
+       "first_audio_sent_rel_eou": 183.5
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 68.5,
+      "ttfab_client_ms": 414.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 9,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 701.9,
+      "breakdown": {
+       "endpoint_wait": 149.6,
+       "spec_lead": 56.3,
+       "llm_first_token_rel_eou": 403.1,
+       "first_chunk_ready_rel_eou": 471.1,
+       "first_tts_done_rel_eou": 552.0,
+       "first_audio_sent_rel_eou": 552.3
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 57.8,
+      "ttfab_client_ms": 780.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 10,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 693.3,
+      "breakdown": {
+       "endpoint_wait": 149.6,
+       "spec_lead": 74.3,
+       "llm_first_token_rel_eou": 391.2,
+       "first_chunk_ready_rel_eou": 460.1,
+       "first_tts_done_rel_eou": 543.5,
+       "first_audio_sent_rel_eou": 543.7
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 707.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 12,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 292.5,
+      "breakdown": {
+       "endpoint_wait": 141.1,
+       "spec_lead": 50.1,
+       "llm_first_token_rel_eou": 26.1,
+       "first_chunk_ready_rel_eou": 93.1,
+       "first_tts_done_rel_eou": 151.2,
+       "first_audio_sent_rel_eou": 151.4
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 48.7,
+      "ttfab_client_ms": 361.8,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 13,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 645.9,
+      "breakdown": {
+       "endpoint_wait": 158.1,
+       "spec_lead": 86.4,
+       "llm_first_token_rel_eou": 370.4,
+       "first_chunk_ready_rel_eou": 437.2,
+       "first_tts_done_rel_eou": 487.5,
+       "first_audio_sent_rel_eou": 487.8
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 64.5,
+      "ttfab_client_ms": 731.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 697.4,
+      "breakdown": {
+       "endpoint_wait": 146.7,
+       "spec_lead": 51.9,
+       "llm_first_token_rel_eou": 410.8,
+       "first_chunk_ready_rel_eou": 477.8,
+       "first_tts_done_rel_eou": 550.5,
+       "first_audio_sent_rel_eou": 550.7
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 724.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 16,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 662.7,
+      "breakdown": {
+       "endpoint_wait": 144.8,
+       "spec_lead": 67.9,
+       "llm_first_token_rel_eou": 389.3,
+       "first_chunk_ready_rel_eou": 456.7,
+       "first_tts_done_rel_eou": 517.7,
+       "first_audio_sent_rel_eou": 517.9
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 32.7,
+      "ttfab_client_ms": 716.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 17,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 671.7,
+      "breakdown": {
+       "endpoint_wait": 154.8,
+       "spec_lead": 67.6,
+       "llm_first_token_rel_eou": 391.1,
+       "first_chunk_ready_rel_eou": 458.1,
+       "first_tts_done_rel_eou": 516.7,
+       "first_audio_sent_rel_eou": 516.9
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 69.4,
+      "ttfab_client_ms": 761.7,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 19,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 270.9,
+      "breakdown": {
+       "endpoint_wait": 154.0,
+       "spec_lead": 87.8,
+       "llm_first_token_rel_eou": -11.6,
+       "first_chunk_ready_rel_eou": 55.3,
+       "first_tts_done_rel_eou": 116.8,
+       "first_audio_sent_rel_eou": 117.0
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 79.2,
+      "ttfab_client_ms": 370.7,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 12,
+      "server_detect_ms": 24.0,
+      "server_cancel_ms": 24.1,
+      "client_ms": 150.4,
+      "vad_onset_error_ms": 105.9,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 17,
+      "server_detect_ms": 18.1,
+      "server_cancel_ms": 18.2,
+      "client_ms": 21.9,
+      "vad_onset_error_ms": -16.8,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1098,
+     "frames_dropped": 0,
+     "frames_gated": 1077,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.997,
+     "keyframe_ms_avg": 5.375,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 146
+   },
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 1,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 668.4,
+      "breakdown": {
+       "endpoint_wait": 145.5,
+       "spec_lead": 76.0,
+       "llm_first_token_rel_eou": 380.0,
+       "first_chunk_ready_rel_eou": 447.5,
+       "first_tts_done_rel_eou": 522.7,
+       "first_audio_sent_rel_eou": 522.9
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 57.6,
+      "ttfab_client_ms": 746.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 4,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 301.1,
+      "breakdown": {
+       "endpoint_wait": 156.5,
+       "spec_lead": 87.5,
+       "llm_first_token_rel_eou": -4.9,
+       "first_chunk_ready_rel_eou": 65.6,
+       "first_tts_done_rel_eou": 144.4,
+       "first_audio_sent_rel_eou": 144.6
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 13.6,
+      "ttfab_client_ms": 335.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 6,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 282.1,
+      "breakdown": {
+       "endpoint_wait": 154.0,
+       "spec_lead": 88.4,
+       "llm_first_token_rel_eou": -8.8,
+       "first_chunk_ready_rel_eou": 58.2,
+       "first_tts_done_rel_eou": 127.9,
+       "first_audio_sent_rel_eou": 128.1
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 38.0,
+      "ttfab_client_ms": 340.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 7,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 655.4,
+      "breakdown": {
+       "endpoint_wait": 143.2,
+       "spec_lead": 77.6,
+       "llm_first_token_rel_eou": 385.6,
+       "first_chunk_ready_rel_eou": 452.5,
+       "first_tts_done_rel_eou": 512.0,
+       "first_audio_sent_rel_eou": 512.2
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 26.6,
+      "ttfab_client_ms": 702.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 8,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 681.8,
+      "breakdown": {
+       "endpoint_wait": 150.6,
+       "spec_lead": 67.6,
+       "llm_first_token_rel_eou": 392.8,
+       "first_chunk_ready_rel_eou": 460.1,
+       "first_tts_done_rel_eou": 531.0,
+       "first_audio_sent_rel_eou": 531.2
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 695.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 10,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 295.1,
+      "breakdown": {
+       "endpoint_wait": 141.5,
+       "spec_lead": 52.2,
+       "llm_first_token_rel_eou": 25.0,
+       "first_chunk_ready_rel_eou": 91.8,
+       "first_tts_done_rel_eou": 153.3,
+       "first_audio_sent_rel_eou": 153.5
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 49.0,
+      "ttfab_client_ms": 364.7,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 11,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 633.2,
+      "breakdown": {
+       "endpoint_wait": 156.2,
+       "spec_lead": 92.5,
+       "llm_first_token_rel_eou": 363.7,
+       "first_chunk_ready_rel_eou": 430.5,
+       "first_tts_done_rel_eou": 476.8,
+       "first_audio_sent_rel_eou": 477.0
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 64.6,
+      "ttfab_client_ms": 718.3,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 12,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 691.1,
+      "breakdown": {
+       "endpoint_wait": 147.7,
+       "spec_lead": 50.7,
+       "llm_first_token_rel_eou": 410.7,
+       "first_chunk_ready_rel_eou": 477.6,
+       "first_tts_done_rel_eou": 543.2,
+       "first_audio_sent_rel_eou": 543.4
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 714.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 681.0,
+      "breakdown": {
+       "endpoint_wait": 161.9,
+       "spec_lead": 92.1,
+       "llm_first_token_rel_eou": 366.2,
+       "first_chunk_ready_rel_eou": 433.4,
+       "first_tts_done_rel_eou": 518.9,
+       "first_audio_sent_rel_eou": 519.2
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 0.8,
+      "ttfab_client_ms": 702.3,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 15,
+      "heard_as": "pound me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 665.4,
+      "breakdown": {
+       "endpoint_wait": 154.1,
+       "spec_lead": 68.2,
+       "llm_first_token_rel_eou": 387.9,
+       "first_chunk_ready_rel_eou": 454.7,
+       "first_tts_done_rel_eou": 511.1,
+       "first_audio_sent_rel_eou": 511.3
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 66.6,
+      "ttfab_client_ms": 752.5,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 16,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 668.9,
+      "breakdown": {
+       "endpoint_wait": 145.6,
+       "spec_lead": 76.0,
+       "llm_first_token_rel_eou": 380.6,
+       "first_chunk_ready_rel_eou": 447.6,
+       "first_tts_done_rel_eou": 523.1,
+       "first_audio_sent_rel_eou": 523.2
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 53.5,
+      "ttfab_client_ms": 743.1,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 10,
+      "server_detect_ms": 25.6,
+      "server_cancel_ms": 25.7,
+      "client_ms": 86.0,
+      "vad_onset_error_ms": 39.9,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 15,
+      "server_detect_ms": 18.8,
+      "server_cancel_ms": 18.9,
+      "client_ms": 28.6,
+      "vad_onset_error_ms": -10.8,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1099,
+     "frames_dropped": 0,
+     "frames_gated": 1078,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.989,
+     "keyframe_ms_avg": 5.224,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 140
+   }
+  ],
+  "env": {
+   "RTMM_LLM_BACKEND": "ollama",
+   "RTMM_OLLAMA_URL": "http://127.0.0.1:11500",
+   "RTMM_PREWARM": "0",
+   "_FAKE_OLLAMA": "1"
+  },
+  "sim": {}
+ },
+ "stress_net_jitter_30fps": {
+  "summary": {
+   "runs": 1,
+   "turns": 11,
+   "turns_answered": 11,
+   "ttfab_client_ms": {
+    "p50": 574.4,
+    "p90": 618.2,
+    "p99": 628.3,
+    "mean": 579.0,
+    "under_500_pct": 0.0
+   },
+   "ttfab_server_ms": {
+    "p50": 406.8,
+    "p90": 423.9
+   },
+   "vad_end_lag_ms_p50": 49.6,
+   "stage_p50_ms": {
+    "endpoint_wait": 141.8,
+    "llm_first_token_rel_eou": 108.8,
+    "first_chunk_ready_rel_eou": 176.7,
+    "first_tts_done_rel_eou": 249.1,
+    "first_audio_sent_rel_eou": 249.2
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.818,
+   "image_tokens_mean": 338.7,
+   "bargein": {
+    "intended": 2,
+    "all_events": 3,
+    "client_ms_p50": 208.4,
+    "client_ms_max": 252.1,
+    "client_ms_all": [
+     252.1,
+     164.8
+    ],
+    "server_cancel_ms_p50": 28.7,
+    "vad_onset_error_ms_p50": 51.2
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 2195,
+    "frames_dropped": 0,
+    "frames_gated": 2174,
+    "keyframes": 21,
+    "keyframe_rate": 0.0096,
+    "gate_ms_avg": 0.999,
+    "keyframe_ms_avg": 5.958,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 392.6,
+      "breakdown": {
+       "endpoint_wait": 156.3,
+       "spec_lead": 88.2,
+       "llm_first_token_rel_eou": 93.0,
+       "first_chunk_ready_rel_eou": 161.4,
+       "first_tts_done_rel_eou": 236.0,
+       "first_audio_sent_rel_eou": 236.2
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 25.0,
+      "ttfab_client_ms": 552.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 372.3,
+      "breakdown": {
+       "endpoint_wait": 140.2,
+       "spec_lead": 84.5,
+       "llm_first_token_rel_eou": 99.0,
+       "first_chunk_ready_rel_eou": 165.6,
+       "first_tts_done_rel_eou": 232.0,
+       "first_audio_sent_rel_eou": 232.2
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 45.5,
+      "ttfab_client_ms": 574.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 8,
+      "heard_as": "what color is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 423.9,
+      "breakdown": {
+       "endpoint_wait": 137.8,
+       "spec_lead": 62.3,
+       "llm_first_token_rel_eou": 121.1,
+       "first_chunk_ready_rel_eou": 189.0,
+       "first_tts_done_rel_eou": 285.9,
+       "first_audio_sent_rel_eou": 286.1
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 70.2,
+      "ttfab_client_ms": 617.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 9,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 422.7,
+      "breakdown": {
+       "endpoint_wait": 141.8,
+       "spec_lead": 53.0,
+       "llm_first_token_rel_eou": 129.1,
+       "first_chunk_ready_rel_eou": 197.3,
+       "first_tts_done_rel_eou": 280.6,
+       "first_audio_sent_rel_eou": 280.9
+      },
+      "image_tokens": 444,
+      "vad_end_lag_ms": 57.0,
+      "ttfab_client_ms": 618.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 10,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 386.3,
+      "breakdown": {
+       "endpoint_wait": 137.1,
+       "spec_lead": 60.7,
+       "llm_first_token_rel_eou": 121.2,
+       "first_chunk_ready_rel_eou": 188.4,
+       "first_tts_done_rel_eou": 249.1,
+       "first_audio_sent_rel_eou": 249.2
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 523.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 12,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 436.9,
+      "breakdown": {
+       "endpoint_wait": 123.8,
+       "spec_lead": 32.0,
+       "llm_first_token_rel_eou": 149.4,
+       "first_chunk_ready_rel_eou": 216.2,
+       "first_tts_done_rel_eou": 312.8,
+       "first_audio_sent_rel_eou": 313.1
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 49.6,
+      "ttfab_client_ms": 629.4,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 13,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 350.3,
+      "breakdown": {
+       "endpoint_wait": 122.4,
+       "spec_lead": 73.9,
+       "llm_first_token_rel_eou": 108.3,
+       "first_chunk_ready_rel_eou": 176.7,
+       "first_tts_done_rel_eou": 227.7,
+       "first_audio_sent_rel_eou": 227.9
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 55.4,
+      "ttfab_client_ms": 540.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 411.0,
+      "breakdown": {
+       "endpoint_wait": 154.9,
+       "spec_lead": 52.3,
+       "llm_first_token_rel_eou": 129.4,
+       "first_chunk_ready_rel_eou": 196.4,
+       "first_tts_done_rel_eou": 255.9,
+       "first_audio_sent_rel_eou": 256.1
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 537.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 16,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 406.8,
+      "breakdown": {
+       "endpoint_wait": 147.8,
+       "spec_lead": 75.0,
+       "llm_first_token_rel_eou": 108.8,
+       "first_chunk_ready_rel_eou": 175.6,
+       "first_tts_done_rel_eou": 258.8,
+       "first_audio_sent_rel_eou": 259.0
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 32.6,
+      "ttfab_client_ms": 574.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 17,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 413.8,
+      "breakdown": {
+       "endpoint_wait": 181.5,
+       "spec_lead": 79.3,
+       "llm_first_token_rel_eou": 102.9,
+       "first_chunk_ready_rel_eou": 170.8,
+       "first_tts_done_rel_eou": 231.9,
+       "first_audio_sent_rel_eou": 232.3
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 69.8,
+      "ttfab_client_ms": 610.1,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 19,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 371.7,
+      "breakdown": {
+       "endpoint_wait": 155.3,
+       "spec_lead": 91.7,
+       "llm_first_token_rel_eou": 89.8,
+       "first_chunk_ready_rel_eou": 156.5,
+       "first_tts_done_rel_eou": 216.2,
+       "first_audio_sent_rel_eou": 216.5
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 72.3,
+      "ttfab_client_ms": 591.6,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 5,
+      "server_detect_ms": 37.3,
+      "server_cancel_ms": 37.4,
+      "client_ms": null,
+      "vad_onset_error_ms": null,
+      "heard": "I can see three objects: a red circle, a green triangle, a blue square."
+     },
+     {
+      "turn_id": 12,
+      "server_detect_ms": 28.6,
+      "server_cancel_ms": 28.7,
+      "client_ms": 252.1,
+      "vad_onset_error_ms": 95.2,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 17,
+      "server_detect_ms": 12.5,
+      "server_cancel_ms": 12.6,
+      "client_ms": 164.8,
+      "vad_onset_error_ms": 7.2,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 2195,
+     "frames_dropped": 0,
+     "frames_gated": 2174,
+     "keyframes": 21,
+     "keyframe_rate": 0.0096,
+     "gate_ms_avg": 0.999,
+     "keyframe_ms_avg": 5.958,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 147
+   }
+  ],
+  "env": {},
+  "sim": {
+   "net_delay": 40,
+   "net_jitter": 30,
+   "video_fps": 30
+  }
+ },
+ "residual_echo_-30dB": {
+  "summary": {
+   "runs": 1,
+   "turns": 11,
+   "turns_answered": 11,
+   "ttfab_client_ms": {
+    "p50": 465.9,
+    "p90": 500.7,
+    "p99": 510.6,
+    "mean": 471.2,
+    "under_500_pct": 81.8
+   },
+   "ttfab_server_ms": {
+    "p50": 400.3,
+    "p90": 412.6
+   },
+   "vad_end_lag_ms_p50": 48.1,
+   "stage_p50_ms": {
+    "endpoint_wait": 149.2,
+    "llm_first_token_rel_eou": 112.5,
+    "first_chunk_ready_rel_eou": 179.9,
+    "first_tts_done_rel_eou": 242.5,
+    "first_audio_sent_rel_eou": 242.6
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.818,
+   "image_tokens_mean": 338.7,
+   "bargein": {
+    "intended": 2,
+    "all_events": 2,
+    "client_ms_p50": 57.3,
+    "client_ms_max": 78.3,
+    "client_ms_all": [
+     78.3,
+     36.4
+    ],
+    "server_cancel_ms_p50": 24.4,
+    "vad_onset_error_ms_p50": 12.4
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1101,
+    "frames_dropped": 0,
+    "frames_gated": 1080,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 0.963,
+    "keyframe_ms_avg": 5.376,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 386.3,
+      "breakdown": {
+       "endpoint_wait": 157.6,
+       "spec_lead": 93.7,
+       "llm_first_token_rel_eou": 89.3,
+       "first_chunk_ready_rel_eou": 157.1,
+       "first_tts_done_rel_eou": 227.7,
+       "first_audio_sent_rel_eou": 228.6
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 25.3,
+      "ttfab_client_ms": 432.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 386.5,
+      "breakdown": {
+       "endpoint_wait": 145.4,
+       "spec_lead": 76.2,
+       "llm_first_token_rel_eou": 106.0,
+       "first_chunk_ready_rel_eou": 173.3,
+       "first_tts_done_rel_eou": 240.9,
+       "first_audio_sent_rel_eou": 241.1
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 47.3,
+      "ttfab_client_ms": 454.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 7,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 407.2,
+      "breakdown": {
+       "endpoint_wait": 142.0,
+       "spec_lead": 65.1,
+       "llm_first_token_rel_eou": 118.2,
+       "first_chunk_ready_rel_eou": 185.0,
+       "first_tts_done_rel_eou": 265.0,
+       "first_audio_sent_rel_eou": 265.2
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 69.9,
+      "ttfab_client_ms": 497.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 8,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 381.0,
+      "breakdown": {
+       "endpoint_wait": 149.2,
+       "spec_lead": 77.3,
+       "llm_first_token_rel_eou": 104.8,
+       "first_chunk_ready_rel_eou": 171.1,
+       "first_tts_done_rel_eou": 231.6,
+       "first_audio_sent_rel_eou": 231.8
+      },
+      "image_tokens": 444,
+      "vad_end_lag_ms": 58.0,
+      "ttfab_client_ms": 459.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 9,
+      "heard_as": "where is the blue square",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 400.3,
+      "breakdown": {
+       "endpoint_wait": 157.7,
+       "spec_lead": 68.4,
+       "llm_first_token_rel_eou": 113.5,
+       "first_chunk_ready_rel_eou": 180.8,
+       "first_tts_done_rel_eou": 242.5,
+       "first_audio_sent_rel_eou": 242.6
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 25.1,
+      "ttfab_client_ms": 446.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 11,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 406.7,
+      "breakdown": {
+       "endpoint_wait": 141.5,
+       "spec_lead": 42.8,
+       "llm_first_token_rel_eou": 138.6,
+       "first_chunk_ready_rel_eou": 205.9,
+       "first_tts_done_rel_eou": 265.0,
+       "first_audio_sent_rel_eou": 265.2
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.1,
+      "ttfab_client_ms": 475.3,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 12,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 412.1,
+      "breakdown": {
+       "endpoint_wait": 149.4,
+       "spec_lead": 56.4,
+       "llm_first_token_rel_eou": 125.7,
+       "first_chunk_ready_rel_eou": 194.5,
+       "first_tts_done_rel_eou": 262.5,
+       "first_audio_sent_rel_eou": 262.7
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 78.8,
+      "ttfab_client_ms": 511.7,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 13,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 429.1,
+      "breakdown": {
+       "endpoint_wait": 146.4,
+       "spec_lead": 48.6,
+       "llm_first_token_rel_eou": 133.3,
+       "first_chunk_ready_rel_eou": 199.5,
+       "first_tts_done_rel_eou": 282.6,
+       "first_audio_sent_rel_eou": 282.8
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 452.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 15,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 412.6,
+      "breakdown": {
+       "endpoint_wait": 146.0,
+       "spec_lead": 73.1,
+       "llm_first_token_rel_eou": 110.1,
+       "first_chunk_ready_rel_eou": 178.7,
+       "first_tts_done_rel_eou": 266.4,
+       "first_audio_sent_rel_eou": 266.7
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 32.6,
+      "ttfab_client_ms": 465.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 16,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 397.4,
+      "breakdown": {
+       "endpoint_wait": 155.1,
+       "spec_lead": 70.6,
+       "llm_first_token_rel_eou": 112.5,
+       "first_chunk_ready_rel_eou": 179.9,
+       "first_tts_done_rel_eou": 242.2,
+       "first_audio_sent_rel_eou": 242.4
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 69.8,
+      "ttfab_client_ms": 487.7,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 18,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 383.1,
+      "breakdown": {
+       "endpoint_wait": 153.9,
+       "spec_lead": 79.6,
+       "llm_first_token_rel_eou": 101.8,
+       "first_chunk_ready_rel_eou": 169.7,
+       "first_tts_done_rel_eou": 229.1,
+       "first_audio_sent_rel_eou": 229.3
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 97.1,
+      "ttfab_client_ms": 500.7,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 11,
+      "server_detect_ms": 34.4,
+      "server_cancel_ms": 34.4,
+      "client_ms": 78.3,
+      "vad_onset_error_ms": 23.2,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 16,
+      "server_detect_ms": 14.3,
+      "server_cancel_ms": 14.4,
+      "client_ms": 36.4,
+      "vad_onset_error_ms": 1.6,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1101,
+     "frames_dropped": 0,
+     "frames_gated": 1080,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.963,
+     "keyframe_ms_avg": 5.376,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 144
+   }
+  ],
+  "env": {},
+  "sim": {
+   "echo_db": -30
+  }
+ },
+ "residual_echo_-30dB_guarded": {
+  "summary": {
+   "runs": 2,
+   "turns": 22,
+   "turns_answered": 22,
+   "ttfab_client_ms": {
+    "p50": 455.0,
+    "p90": 501.3,
+    "p99": 522.6,
+    "mean": 459.7,
+    "under_500_pct": 86.4
+   },
+   "ttfab_server_ms": {
+    "p50": 396.9,
+    "p90": 416.4
+   },
+   "vad_end_lag_ms_p50": 47.1,
+   "stage_p50_ms": {
+    "endpoint_wait": 149.2,
+    "llm_first_token_rel_eou": 109.8,
+    "first_chunk_ready_rel_eou": 178.6,
+    "first_tts_done_rel_eou": 241.4,
+    "first_audio_sent_rel_eou": 241.6
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.818,
+   "image_tokens_mean": 338.7,
+   "bargein": {
+    "intended": 4,
+    "all_events": 4,
+    "client_ms_p50": 127.7,
+    "client_ms_max": 161.7,
+    "client_ms_all": [
+     159.5,
+     95.9,
+     161.7,
+     66.9
+    ],
+    "server_cancel_ms_p50": 53.1,
+    "vad_onset_error_ms_p50": 51.9
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1098,
+    "frames_dropped": 0,
+    "frames_gated": 1077,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 1.017,
+    "keyframe_ms_avg": 5.806,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 382.8,
+      "breakdown": {
+       "endpoint_wait": 157.5,
+       "spec_lead": 89.2,
+       "llm_first_token_rel_eou": 93.4,
+       "first_chunk_ready_rel_eou": 160.9,
+       "first_tts_done_rel_eou": 225.0,
+       "first_audio_sent_rel_eou": 225.2
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 24.4,
+      "ttfab_client_ms": 427.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 378.3,
+      "breakdown": {
+       "endpoint_wait": 145.7,
+       "spec_lead": 77.1,
+       "llm_first_token_rel_eou": 104.7,
+       "first_chunk_ready_rel_eou": 171.6,
+       "first_tts_done_rel_eou": 232.4,
+       "first_audio_sent_rel_eou": 232.6
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 47.0,
+      "ttfab_client_ms": 445.9,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 7,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 412.6,
+      "breakdown": {
+       "endpoint_wait": 139.9,
+       "spec_lead": 40.1,
+       "llm_first_token_rel_eou": 142.7,
+       "first_chunk_ready_rel_eou": 209.5,
+       "first_tts_done_rel_eou": 272.5,
+       "first_audio_sent_rel_eou": 272.7
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 71.4,
+      "ttfab_client_ms": 504.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 8,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 379.0,
+      "breakdown": {
+       "endpoint_wait": 149.4,
+       "spec_lead": 76.1,
+       "llm_first_token_rel_eou": 106.2,
+       "first_chunk_ready_rel_eou": 175.1,
+       "first_tts_done_rel_eou": 229.4,
+       "first_audio_sent_rel_eou": 229.6
+      },
+      "image_tokens": 444,
+      "vad_end_lag_ms": 58.4,
+      "ttfab_client_ms": 457.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 9,
+      "heard_as": "where is the blue square",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 398.7,
+      "breakdown": {
+       "endpoint_wait": 157.5,
+       "spec_lead": 67.0,
+       "llm_first_token_rel_eou": 115.5,
+       "first_chunk_ready_rel_eou": 183.6,
+       "first_tts_done_rel_eou": 241.0,
+       "first_audio_sent_rel_eou": 241.2
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 25.2,
+      "ttfab_client_ms": 444.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 11,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 403.9,
+      "breakdown": {
+       "endpoint_wait": 142.9,
+       "spec_lead": 47.7,
+       "llm_first_token_rel_eou": 133.7,
+       "first_chunk_ready_rel_eou": 201.3,
+       "first_tts_done_rel_eou": 260.8,
+       "first_audio_sent_rel_eou": 260.9
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 48.5,
+      "ttfab_client_ms": 472.7,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 13,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 383.0,
+      "breakdown": {
+       "endpoint_wait": 149.6,
+       "spec_lead": 71.6,
+       "llm_first_token_rel_eou": 110.0,
+       "first_chunk_ready_rel_eou": 176.9,
+       "first_tts_done_rel_eou": 233.2,
+       "first_audio_sent_rel_eou": 233.4
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 82.7,
+      "ttfab_client_ms": 486.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 418.2,
+      "breakdown": {
+       "endpoint_wait": 147.0,
+       "spec_lead": 50.5,
+       "llm_first_token_rel_eou": 132.2,
+       "first_chunk_ready_rel_eou": 199.1,
+       "first_tts_done_rel_eou": 271.0,
+       "first_audio_sent_rel_eou": 271.2
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 441.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 16,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 405.7,
+      "breakdown": {
+       "endpoint_wait": 144.5,
+       "spec_lead": 73.6,
+       "llm_first_token_rel_eou": 109.7,
+       "first_chunk_ready_rel_eou": 179.5,
+       "first_tts_done_rel_eou": 261.0,
+       "first_audio_sent_rel_eou": 261.2
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 32.5,
+      "ttfab_client_ms": 459.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 17,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 387.4,
+      "breakdown": {
+       "endpoint_wait": 153.1,
+       "spec_lead": 66.9,
+       "llm_first_token_rel_eou": 115.6,
+       "first_chunk_ready_rel_eou": 183.1,
+       "first_tts_done_rel_eou": 234.2,
+       "first_audio_sent_rel_eou": 234.3
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 68.0,
+      "ttfab_client_ms": 476.0,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 19,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 399.2,
+      "breakdown": {
+       "endpoint_wait": 149.0,
+       "spec_lead": 66.5,
+       "llm_first_token_rel_eou": 115.6,
+       "first_chunk_ready_rel_eou": 184.0,
+       "first_tts_done_rel_eou": 250.0,
+       "first_audio_sent_rel_eou": 250.2
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 107.7,
+      "ttfab_client_ms": 527.4,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 11,
+      "server_detect_ms": 46.9,
+      "server_cancel_ms": 47.0,
+      "client_ms": 159.5,
+      "vad_onset_error_ms": 92.0,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 17,
+      "server_detect_ms": 63.3,
+      "server_cancel_ms": 63.4,
+      "client_ms": 95.9,
+      "vad_onset_error_ms": 11.7,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1099,
+     "frames_dropped": 0,
+     "frames_gated": 1078,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 0.954,
+     "keyframe_ms_avg": 5.196,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 147
+   },
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 1,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 400.2,
+      "breakdown": {
+       "endpoint_wait": 145.8,
+       "spec_lead": 69.4,
+       "llm_first_token_rel_eou": 113.5,
+       "first_chunk_ready_rel_eou": 179.7,
+       "first_tts_done_rel_eou": 254.2,
+       "first_audio_sent_rel_eou": 254.4
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 56.4,
+      "ttfab_client_ms": 477.0,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 4,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 361.3,
+      "breakdown": {
+       "endpoint_wait": 157.5,
+       "spec_lead": 96.1,
+       "llm_first_token_rel_eou": 85.7,
+       "first_chunk_ready_rel_eou": 152.5,
+       "first_tts_done_rel_eou": 203.5,
+       "first_audio_sent_rel_eou": 203.7
+      },
+      "image_tokens": 396,
+      "vad_end_lag_ms": 15.8,
+      "ttfab_client_ms": 397.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 5,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 376.0,
+      "breakdown": {
+       "endpoint_wait": 152.7,
+       "spec_lead": 89.7,
+       "llm_first_token_rel_eou": 93.8,
+       "first_chunk_ready_rel_eou": 161.5,
+       "first_tts_done_rel_eou": 223.1,
+       "first_audio_sent_rel_eou": 223.3
+      },
+      "image_tokens": 426,
+      "vad_end_lag_ms": 39.1,
+      "ttfab_client_ms": 435.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 6,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 377.0,
+      "breakdown": {
+       "endpoint_wait": 143.1,
+       "spec_lead": 76.9,
+       "llm_first_token_rel_eou": 105.3,
+       "first_chunk_ready_rel_eou": 174.1,
+       "first_tts_done_rel_eou": 233.7,
+       "first_audio_sent_rel_eou": 233.9
+      },
+      "image_tokens": 444,
+      "vad_end_lag_ms": 25.2,
+      "ttfab_client_ms": 422.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 7,
+      "heard_as": "where is the blue square",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 390.4,
+      "breakdown": {
+       "endpoint_wait": 158.5,
+       "spec_lead": 76.5,
+       "llm_first_token_rel_eou": 105.9,
+       "first_chunk_ready_rel_eou": 174.1,
+       "first_tts_done_rel_eou": 231.7,
+       "first_audio_sent_rel_eou": 231.9
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 25.3,
+      "ttfab_client_ms": 437.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 9,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 400.6,
+      "breakdown": {
+       "endpoint_wait": 141.7,
+       "spec_lead": 41.0,
+       "llm_first_token_rel_eou": 140.8,
+       "first_chunk_ready_rel_eou": 207.1,
+       "first_tts_done_rel_eou": 258.7,
+       "first_audio_sent_rel_eou": 258.9
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 47.3,
+      "ttfab_client_ms": 468.3,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 11,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 377.2,
+      "breakdown": {
+       "endpoint_wait": 141.5,
+       "spec_lead": 67.4,
+       "llm_first_token_rel_eou": 114.5,
+       "first_chunk_ready_rel_eou": 182.4,
+       "first_tts_done_rel_eou": 235.5,
+       "first_audio_sent_rel_eou": 235.7
+      },
+      "image_tokens": 282,
+      "vad_end_lag_ms": 54.6,
+      "ttfab_client_ms": 452.2,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 12,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 416.8,
+      "breakdown": {
+       "endpoint_wait": 146.4,
+       "spec_lead": 49.3,
+       "llm_first_token_rel_eou": 133.6,
+       "first_chunk_ready_rel_eou": 201.3,
+       "first_tts_done_rel_eou": 270.1,
+       "first_audio_sent_rel_eou": 270.4
+      },
+      "image_tokens": 456,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 440.3,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 14,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 418.1,
+      "breakdown": {
+       "endpoint_wait": 160.3,
+       "spec_lead": 83.8,
+       "llm_first_token_rel_eou": 98.1,
+       "first_chunk_ready_rel_eou": 165.0,
+       "first_tts_done_rel_eou": 257.6,
+       "first_audio_sent_rel_eou": 257.8
+      },
+      "image_tokens": 270,
+      "vad_end_lag_ms": 0.8,
+      "ttfab_client_ms": 439.4,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 15,
+      "heard_as": "pound me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 411.3,
+      "breakdown": {
+       "endpoint_wait": 154.3,
+       "spec_lead": 72.5,
+       "llm_first_token_rel_eou": 109.3,
+       "first_chunk_ready_rel_eou": 177.7,
+       "first_tts_done_rel_eou": 256.7,
+       "first_audio_sent_rel_eou": 256.9
+      },
+      "image_tokens": 264,
+      "vad_end_lag_ms": 69.6,
+      "ttfab_client_ms": 501.6,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 17,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 395.0,
+      "breakdown": {
+       "endpoint_wait": 152.9,
+       "spec_lead": 79.6,
+       "llm_first_token_rel_eou": 102.2,
+       "first_chunk_ready_rel_eou": 171.1,
+       "first_tts_done_rel_eou": 241.8,
+       "first_audio_sent_rel_eou": 242.1
+      },
+      "image_tokens": 258,
+      "vad_end_lag_ms": 83.2,
+      "ttfab_client_ms": 498.7,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 9,
+      "server_detect_ms": 46.6,
+      "server_cancel_ms": 46.7,
+      "client_ms": 161.7,
+      "vad_onset_error_ms": 94.6,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 15,
+      "server_detect_ms": 59.1,
+      "server_cancel_ms": 59.2,
+      "client_ms": 66.9,
+      "vad_onset_error_ms": -12.7,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1098,
+     "frames_dropped": 0,
+     "frames_gated": 1077,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 1.017,
+     "keyframe_ms_avg": 5.806,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 143
+   }
+  ],
+  "env": {
+   "RTMM_BARGEIN_ONSET_WINDOWS": "2",
+   "RTMM_BARGEIN_THRESHOLD": "0.7"
+  },
+  "sim": {
+   "echo_db": -30
+  }
+ },
+ "vllm_sim_prewarm": {
+  "summary": {
+   "runs": 1,
+   "turns": 11,
+   "turns_answered": 11,
+   "ttfab_client_ms": {
+    "p50": 405.6,
+    "p90": 445.5,
+    "p99": 724.8,
+    "mean": 437.0,
+    "under_500_pct": 90.9
+   },
+   "ttfab_server_ms": {
+    "p50": 342.5,
+    "p90": 356.0
+   },
+   "vad_end_lag_ms_p50": 48.7,
+   "stage_p50_ms": {
+    "endpoint_wait": 148.6,
+    "llm_first_token_rel_eou": 27.8,
+    "first_chunk_ready_rel_eou": 94.9,
+    "first_tts_done_rel_eou": 193.6,
+    "first_audio_sent_rel_eou": 193.9
+   },
+   "spec_hit_rate": 1.0,
+   "visual_verbal_accuracy": 1.0,
+   "asr_exact_rate": 0.727,
+   "image_tokens_mean": 209.5,
+   "bargein": {
+    "intended": 2,
+    "all_events": 2,
+    "client_ms_p50": 80.1,
+    "client_ms_max": 134.0,
+    "client_ms_all": [
+     134.0,
+     26.2
+    ],
+    "server_cancel_ms_p50": 26.9,
+    "vad_onset_error_ms_p50": 30.8
+   },
+   "stale_packets": 0,
+   "vision": {
+    "frames_in": 1099,
+    "frames_dropped": 0,
+    "frames_gated": 1078,
+    "keyframes": 21,
+    "keyframe_rate": 0.0191,
+    "gate_ms_avg": 1.11,
+    "keyframe_ms_avg": 7.294,
+    "src_size": [
+     640,
+     480
+    ]
+   }
+  },
+  "runs": [
+   {
+    "turns": [
+     {
+      "kind": "question",
+      "said": "what color is the circle",
+      "expect": [
+       "red"
+      ],
+      "turn_id": 2,
+      "heard_as": "what color is the circle",
+      "response": "The circle is red, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 335.2,
+      "breakdown": {
+       "endpoint_wait": 151.0,
+       "spec_lead": 82.9,
+       "llm_first_token_rel_eou": -5.2,
+       "first_chunk_ready_rel_eou": 61.8,
+       "first_tts_done_rel_eou": 183.9,
+       "first_audio_sent_rel_eou": 184.2
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 29.4,
+      "ttfab_client_ms": 386.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "how many objects do you see",
+      "expect": [
+       "three"
+      ],
+      "turn_id": 5,
+      "heard_as": "how many objects do you see",
+      "response": "I can see three objects: a red circle, a green triangle, a blue square.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 322.1,
+      "breakdown": {
+       "endpoint_wait": 144.2,
+       "spec_lead": 38.9,
+       "llm_first_token_rel_eou": 39.0,
+       "first_chunk_ready_rel_eou": 106.3,
+       "first_tts_done_rel_eou": 177.6,
+       "first_audio_sent_rel_eou": 177.9
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 48.7,
+      "ttfab_client_ms": 392.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what color is the circle now",
+      "expect": [
+       "yellow"
+      ],
+      "turn_id": 8,
+      "heard_as": "what colour is the circle now",
+      "response": "The circle is yellow, on the left side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 313.8,
+      "breakdown": {
+       "endpoint_wait": 143.1,
+       "spec_lead": 58.2,
+       "llm_first_token_rel_eou": 19.4,
+       "first_chunk_ready_rel_eou": 90.6,
+       "first_tts_done_rel_eou": 170.5,
+       "first_audio_sent_rel_eou": 170.7
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 71.2,
+      "ttfab_client_ms": 405.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "and the square",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 9,
+      "heard_as": "and the square",
+      "response": "The square is blue, on the right side.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 342.5,
+      "breakdown": {
+       "endpoint_wait": 148.6,
+       "spec_lead": 56.3,
+       "llm_first_token_rel_eou": 23.2,
+       "first_chunk_ready_rel_eou": 90.9,
+       "first_tts_done_rel_eou": 193.6,
+       "first_audio_sent_rel_eou": 193.9
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 43.3,
+      "ttfab_client_ms": 413.1,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "where is the blue square",
+      "expect": [
+       "left"
+      ],
+      "turn_id": 10,
+      "heard_as": "where is the blue squa",
+      "response": "The blue square is on the left of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 340.0,
+      "breakdown": {
+       "endpoint_wait": 149.3,
+       "spec_lead": 54.4,
+       "llm_first_token_rel_eou": 22.3,
+       "first_chunk_ready_rel_eou": 89.4,
+       "first_tts_done_rel_eou": 190.4,
+       "first_audio_sent_rel_eou": 190.7
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": -6.4,
+      "ttfab_client_ms": 355.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "describe what you see in front of you",
+      "expect": [
+       "yellow",
+       "circle"
+      ],
+      "turn_id": 12,
+      "heard_as": "describe what you see in front of you",
+      "response": "I can see a blue square on the left, a green triangle on the center, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 352.5,
+      "breakdown": {
+       "endpoint_wait": 141.0,
+       "spec_lead": 20.6,
+       "llm_first_token_rel_eou": 60.1,
+       "first_chunk_ready_rel_eou": 127.7,
+       "first_tts_done_rel_eou": 211.2,
+       "first_audio_sent_rel_eou": 211.4
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 49.4,
+      "ttfab_client_ms": 422.5,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "stop how many triangles are there",
+      "expect": [
+       "one"
+      ],
+      "turn_id": 14,
+      "heard_as": "stop how many triangles are there",
+      "response": "I can see one triangle: a green triangle.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 356.0,
+      "breakdown": {
+       "endpoint_wait": 154.7,
+       "spec_lead": 62.3,
+       "llm_first_token_rel_eou": 27.8,
+       "first_chunk_ready_rel_eou": 94.9,
+       "first_tts_done_rel_eou": 200.7,
+       "first_audio_sent_rel_eou": 201.3
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 69.0,
+      "ttfab_client_ms": 445.5,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what changed",
+      "expect": [
+       "triangle"
+      ],
+      "turn_id": 15,
+      "heard_as": "what changed",
+      "response": "Compared with a moment ago, the green triangle went away.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 732.4,
+      "breakdown": {
+       "endpoint_wait": 149.0,
+       "spec_lead": 39.6,
+       "llm_first_token_rel_eou": 422.2,
+       "first_chunk_ready_rel_eou": 489.3,
+       "first_tts_done_rel_eou": 583.1,
+       "first_audio_sent_rel_eou": 583.4
+      },
+      "image_tokens": 384,
+      "vad_end_lag_ms": 2.9,
+      "ttfab_client_ms": 755.8,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "what shape is the yellow object",
+      "expect": [
+       "circle"
+      ],
+      "turn_id": 17,
+      "heard_as": "what shape is the yellow object",
+      "response": "The yellow object is a circle, on the right.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 347.9,
+      "breakdown": {
+       "endpoint_wait": 146.2,
+       "spec_lead": 44.3,
+       "llm_first_token_rel_eou": 32.3,
+       "first_chunk_ready_rel_eou": 99.3,
+       "first_tts_done_rel_eou": 201.5,
+       "first_audio_sent_rel_eou": 201.7
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 32.9,
+      "ttfab_client_ms": 401.6,
+      "correct": true
+     },
+     {
+      "kind": "question",
+      "said": "tell me everything you can see",
+      "expect": [
+       "blue"
+      ],
+      "turn_id": 18,
+      "heard_as": "hell me everything you can see",
+      "response": "I can see a blue square on the left, a yellow circle on the right.",
+      "cancelled": true,
+      "spec_hit": true,
+      "ttfab_server_ms": 351.7,
+      "breakdown": {
+       "endpoint_wait": 153.6,
+       "spec_lead": 30.7,
+       "llm_first_token_rel_eou": 45.6,
+       "first_chunk_ready_rel_eou": 112.7,
+       "first_tts_done_rel_eou": 197.8,
+       "first_audio_sent_rel_eou": 198.1
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 64.5,
+      "ttfab_client_ms": 437.1,
+      "correct": true
+     },
+     {
+      "kind": "interrupt",
+      "said": "wait where is the circle",
+      "expect": [
+       "right"
+      ],
+      "turn_id": 20,
+      "heard_as": "wait where is the circle",
+      "response": "The yellow circle is on the right of the frame.",
+      "cancelled": false,
+      "spec_hit": true,
+      "ttfab_server_ms": 320.5,
+      "breakdown": {
+       "endpoint_wait": 146.2,
+       "spec_lead": 53.8,
+       "llm_first_token_rel_eou": 22.3,
+       "first_chunk_ready_rel_eou": 89.2,
+       "first_tts_done_rel_eou": 174.1,
+       "first_audio_sent_rel_eou": 174.3
+      },
+      "image_tokens": 192,
+      "vad_end_lag_ms": 48.8,
+      "ttfab_client_ms": 391.2,
+      "correct": true
+     }
+    ],
+    "bargeins": [
+     {
+      "turn_id": 12,
+      "server_detect_ms": 31.4,
+      "server_cancel_ms": 31.5,
+      "client_ms": 134.0,
+      "vad_onset_error_ms": 78.4,
+      "heard": "I can see a"
+     },
+     {
+      "turn_id": 18,
+      "server_detect_ms": 20.1,
+      "server_cancel_ms": 22.4,
+      "client_ms": 26.2,
+      "vad_onset_error_ms": -16.8,
+      "heard": "I can see a"
+     }
+    ],
+    "stale_packets": 0,
+    "vision": {
+     "frames_in": 1099,
+     "frames_dropped": 0,
+     "frames_gated": 1078,
+     "keyframes": 21,
+     "keyframe_rate": 0.0191,
+     "gate_ms_avg": 1.11,
+     "keyframe_ms_avg": 7.294,
+     "src_size": [
+      640,
+      480
+     ]
+    },
+    "events": 148
+   }
+  ],
+  "env": {
+   "RTMM_LLM_BACKEND": "openai",
+   "RTMM_OPENAI_BASE_URL": "http://127.0.0.1:11500/v1",
+   "RTMM_OPENAI_MODEL": "fake",
+   "RTMM_OPENAI_API_KEY": "none",
+   "RTMM_OPENAI_PREWARM": "1",
+   "_FAKE_OLLAMA": "1"
+  },
+  "sim": {}
+ }
+}

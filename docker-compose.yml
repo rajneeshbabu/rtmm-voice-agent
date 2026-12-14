@@ -1,0 +1,17 @@
+services:
+  agent:
+    build: .
+    ports: ["8765:8765"]
+    environment:
+      # offline default: grounded mock VLM. To use a real VLM:
+      #   RTMM_LLM_BACKEND=openai RTMM_OPENAI_BASE_URL=... RTMM_OPENAI_MODEL=... RTMM_OPENAI_API_KEY=...
+      RTMM_LLM_BACKEND: ${RTMM_LLM_BACKEND:-mock}
+      RTMM_OPENAI_BASE_URL: ${RTMM_OPENAI_BASE_URL:-https://api.openai.com/v1}
+      RTMM_OPENAI_MODEL: ${RTMM_OPENAI_MODEL:-gpt-4o-mini}
+      RTMM_OPENAI_API_KEY: ${RTMM_OPENAI_API_KEY:-}
+    volumes: ["./results:/app/results"]
+  bench:
+    build: .
+    profiles: ["bench"]
+    command: python -m bench.run_benchmark --quick
+    volumes: ["./results:/app/results"]

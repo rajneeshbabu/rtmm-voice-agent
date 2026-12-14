@@ -1,0 +1,3 @@
+== default (5 runs)
+  [default run 0] ttfab p50=505.9 acc=1.0 barge=[134.7, 31.0]
+  [default run 1] ttfab p50=479.4 acc=1.0 barge=[146.2, 35.1]

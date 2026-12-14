@@ -1,0 +1,10 @@
+aiohttp>=3.9
+websockets>=12
+numpy>=1.26
+opencv-python-headless>=4.9
+onnxruntime>=1.17
+sherpa-onnx==1.12.40   # 2.x pip wheels dropped the espeak-ng frontend Piper voices need
+soundfile>=0.12
+scipy>=1.11
+pytest>=8
+matplotlib>=3.8        # charts only

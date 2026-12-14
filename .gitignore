@@ -1,0 +1,28 @@
+# environments, downloaded models and caches (recreated by ./run.sh on first run)
+.venv/
+.venv-vllm/
+models/
+.hf-cache/
+.cache/
+.home/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# run state and logs written by ./run.sh / cluster scripts
+.setup-done
+.agent-port
+.agent-pid
+agent.log
+agent-prev.log
+setup.log
+vllm-*.log
+rtmm-agent-*.log
+results/traces/
+
+# scratch outputs of the bench / demo scripts
+bench/audio_cache/
+demo/_session.pkl
+demo/_mix.wav
+demo/browser/
+.DS_Store

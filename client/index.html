@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RTMM Voice Agent</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/client/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="dot" id="conn"></span> Real-time multimodal voice agent</div>
+  <div class="controls">
+    <label>Video fps <select id="fps"><option>5</option><option>10</option><option selected>15</option><option>30</option></select></label>
+    <label title="Tick when not using headphones: the agent's voice reaches the mic, so barge-in needs stronger evidence"><input type="checkbox" id="speakers"> On speakers</label>
+    <button id="start">Start</button>
+    <button id="stop" disabled>Stop</button>
+  </div>
+</header>
+<main>
+  <section class="left">
+    <div class="cam">
+      <video id="cam" autoplay muted playsinline></video>
+      <div class="badges">
+        <span id="vadBadge" class="badge">mic idle</span>
+        <span id="agentBadge" class="badge">agent idle</span>
+      </div>
+    </div>
+    <h3>What the model sees this turn</h3>
+    <div id="seen" class="seen"><em>Images selected by the visual buffer appear here.</em></div>
+    <div id="kfLog" class="kflog"></div>
+  </section>
+  <section class="right">
+    <div class="metrics">
+      <div class="tile"><div class="k">Last TTFAB</div><div class="v" id="mTtfab">–</div><div class="s" id="mTtfabS">speech end → first audio</div></div>
+      <div class="tile"><div class="k">p50 TTFAB</div><div class="v" id="mP50">–</div><div class="s" id="mN">0 turns</div></div>
+      <div class="tile"><div class="k">Barge-in</div><div class="v" id="mBarge">–</div><div class="s">speech onset → playback stopped</div></div>
+      <div class="tile"><div class="k">Frames → keyframes</div><div class="v" id="mKf">–</div><div class="s" id="mKfS">vision gate</div></div>
+    </div>
+    <div id="breakdown" class="breakdown"></div>
+    <div id="log" class="log"></div>
+    <div class="partial" id="partial"></div>
+    <form id="textForm" class="textbar">
+      <input id="textIn" placeholder="Or type a question about what the camera sees…" autocomplete="off">
+      <button id="textGo" disabled>Ask</button>
+    </form>
+  </section>
+</main>
+<script src="/client/app.js"></script>
+</body>
+</html>
