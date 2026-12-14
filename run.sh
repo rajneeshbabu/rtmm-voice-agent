@@ -65,7 +65,10 @@ if [ -n "$REMOTE" ]; then
   echo
   echo "Agent is open at $URL  (camera + mic need Chrome; press Start)"
   echo "Stop it with:  ./run.sh --remote $REMOTE --stop"
-  if command -v open >/dev/null; then open "$URL"; elif command -v xdg-open >/dev/null; then xdg-open "$URL"; fi
+  # open the page in front: Chrome (camera + mic work best there), else Safari, else the default browser
+  if command -v open >/dev/null; then
+    open -b com.google.Chrome "$URL" 2>/dev/null || open -a Safari "$URL" 2>/dev/null || open "$URL"
+  elif command -v xdg-open >/dev/null; then xdg-open "$URL"; fi
   exit 0
 fi
 
