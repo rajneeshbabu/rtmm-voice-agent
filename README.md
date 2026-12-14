@@ -263,7 +263,7 @@ PYTHONPATH=. .venv/bin/python -m pytest -q tests                                
 PYTHONPATH=. .venv/bin/python -m bench.vlm_probe --backend openai --models default      # VLM latency (agent running)
 make bench-quick      # one 74 s scripted session: TTFAB, barge-in, accuracy
 make bench            # full suite (~16 min)
-make eval charts      # VAD and vision evaluations, charts in results/
+make eval charts      # VAD and vision evaluations (results/), charts (docs/)
 ```
 
 ---

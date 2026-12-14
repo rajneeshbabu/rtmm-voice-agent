@@ -1,4 +1,4 @@
-"""Static charts for the report (results/*.png)."""
+"""Static charts for the report: reads results/*.json, writes docs/*.png."""
 from __future__ import annotations
 
 import json
@@ -9,7 +9,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
-R = Path("results")
+R = Path("results")      # benchmark / evaluation data
+D = Path("docs")         # charts, linked from README.md and docs/REPORT.md
 BLUE, ORANGE, AQUA, YELLOW, VIOLET = "#257de0", "#f47230", "#00b894", "#f2a600", "#6a4ce2"
 INK, INK2, GRID = "#1f1f1f", "#6b6b6b", "#e6e6e6"
 
@@ -49,7 +50,7 @@ def ttfab_by_condition(b):
         fig.text(0.01, 0.005, "* fake Ollama with assumed prefill timings: 450 ms cold, 70 ms warm",
                  fontsize=7.5, color=INK2)
     fig.tight_layout()
-    fig.savefig(R / "ttfab_by_condition.png")
+    fig.savefig(D / "ttfab_by_condition.png")
 
 
 def waterfall(b):
@@ -83,7 +84,7 @@ def waterfall(b):
     ax.set_xlabel("ms after the user's last voiced sample (median of default runs)")
     ax.set_title(f"Where the {cli:.0f} ms go: the VLM and TTS start before the turn is confirmed")
     fig.tight_layout()
-    fig.savefig(R / "latency_waterfall.png")
+    fig.savefig(D / "latency_waterfall.png")
 
 
 def ttft_sweep(b):
@@ -107,7 +108,7 @@ def ttft_sweep(b):
     ax.set_xlim(80, 390)
     ax.set_title("TTFAB vs. model TTFT")
     fig.tight_layout()
-    fig.savefig(R / "ttft_sweep.png")
+    fig.savefig(D / "ttft_sweep.png")
 
 
 def vad_f1():
@@ -128,7 +129,7 @@ def vad_f1():
     axs[0].set_ylabel("Frame-level F1")
     axs[0].set_ylim(0.35, 1.0)
     fig.tight_layout()
-    fig.savefig(R / "vad_f1.png")
+    fig.savefig(D / "vad_f1.png")
 
 
 def main():
@@ -137,7 +138,7 @@ def main():
     waterfall(b)
     ttft_sweep(b)
     vad_f1()
-    print("charts written to results/")
+    print("charts written to docs/")
 
 
 if __name__ == "__main__":
