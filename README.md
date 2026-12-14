@@ -1,5 +1,7 @@
 # Real-Time Multimodal Voice Agent
 
+**Author:** Rajneesh Babu · **Report:** [`docs/REPORT.pdf`](docs/REPORT.pdf) · **Code:** https://github.com/rajneeshbabu/rtmm-voice-agent/tree/main
+
 A streaming video + voice assistant. You talk to it while your webcam is on; it watches the video continuously, understands your question, looks at the right camera frames with a vision-language model (VLM), and **starts speaking its answer about 0.3–0.4 s after you stop talking**. Talk over it and it stops mid-sentence (barge-in).
 
 Everything runs on your own hardware: one NVIDIA GPU for the vision model and speech recognition, the CPU for voice activity detection and speech synthesis, and a browser page as the client. All models are pretrained and downloaded once; **nothing is trained**, and starting the agent runs no tests or benchmarks.
