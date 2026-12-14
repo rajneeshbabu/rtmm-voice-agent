@@ -1,6 +1,6 @@
 # Real-Time Multimodal Voice Agent
 
-**Author:** Rajneesh Babu · **Report:** [`docs/REPORT.pdf`](docs/REPORT.pdf) · **Code:** https://github.com/rajneeshbabu/rtmm-voice-agent/tree/main
+**Author:** Rajneesh Babu · **Report:** [`REPORT.pdf`](REPORT.pdf) · **Code:** https://github.com/rajneeshbabu/rtmm-voice-agent/tree/main
 
 A streaming video + voice assistant. You talk to it while your webcam is on; it watches the video continuously, understands your question, looks at the right camera frames with a vision-language model (VLM), and **starts speaking its answer about 0.3–0.4 s after you stop talking**. Talk over it and it stops mid-sentence (barge-in).
 
@@ -11,7 +11,7 @@ Everything runs on your own hardware: one NVIDIA GPU for the vision model and sp
 ./run.sh --remote user@server:/path/to/rtmm-voice-agent     # or from your laptop: also opens the browser
 ```
 
-![Architecture](docs/architecture.png)
+![Architecture](figures/architecture.png)
 
 ---
 
@@ -71,7 +71,7 @@ Measured with the code in this repository: Qwen3-VL-8B in vLLM and Whisper on th
 
 ### Offline evaluations (CPU, real components)
 
-From the [technical report](docs/REPORT.pdf), measured on a 2-core CPU VM. VAD, ASR, TTS, the vision gate, transport and orchestration are real; the VLM's *timing* was simulated there, so those latency figures are not GPU results.
+From the [technical report](REPORT.pdf), measured on a 2-core CPU VM. VAD, ASR, TTS, the vision gate, transport and orchestration are real; the VLM's *timing* was simulated there, so those latency figures are not GPU results.
 
 | Requirement | Result |
 |---|---|
@@ -80,7 +80,7 @@ From the [technical report](docs/REPORT.pdf), measured on a 2-core CPU VM. VAD, 
 | Barge-in (Phase 4) | client p50 72 ms, max 144 ms over 10 scripted interruptions; server cancels all tasks 15 ms (median) after detected onset |
 | Speculative pipelining (Phase 3) | p50 TTFAB 457 ms with it, 674 ms without (VLM first token simulated at 180 ms) |
 
-Charts: [`docs/ttfab_by_condition.png`](docs/ttfab_by_condition.png), [`docs/latency_waterfall.png`](docs/latency_waterfall.png), [`docs/vad_f1.png`](docs/vad_f1.png), [`docs/ttft_sweep.png`](docs/ttft_sweep.png). Raw data: [`results/`](results/).
+Charts: [`figures/ttfab_by_condition.png`](figures/ttfab_by_condition.png), [`figures/latency_waterfall.png`](figures/latency_waterfall.png), [`figures/vad_f1.png`](figures/vad_f1.png), [`figures/ttft_sweep.png`](figures/ttft_sweep.png). Raw data: [`results/`](results/).
 
 ---
 
@@ -194,7 +194,7 @@ To make a demo video, record the screen together with system audio, so the agent
 * **Streaming output.** The first chunk is cut at the first clause or 2–4 words so audio starts early; later chunks follow sentence boundaries for natural prosody. Audio is paced ~240 ms ahead of real time, so the server knows what the user has heard and a cancelled turn never leaves seconds of audio buffered.
 * **Barge-in.** Speech onset while agent audio is audible sends `interrupt` first (the client flushes its playout buffer and drops packets of that turn), then cancels the VLM, TTS and sender tasks; closing the HTTP stream aborts generation in vLLM. History keeps only the part of the answer the user heard, marked "[interrupted by user]".
 
-Full design discussion and measurements: [`docs/REPORT.pdf`](docs/REPORT.pdf).
+Full design discussion and measurements: [`REPORT.pdf`](REPORT.pdf).
 
 ### Metric definitions
 
@@ -250,7 +250,8 @@ Example: `RTMM_HF_MODEL=Qwen/Qwen3-VL-4B-Instruct CUDA_VISIBLE_DEVICES=1 ./run.s
 | `scripts/download_models.sh` | speech models (resumes interrupted downloads) |
 | `bench/` | simulated client, benchmark runner, VAD and vision evaluations, VLM latency probe, charts |
 | `tests/` | unit tests and an end-to-end session test |
-| `docs/` | technical report (`REPORT.pdf`) and charts |
+| `REPORT.pdf` | technical report: what was done and how the task was achieved |
+| `figures/` | architecture diagram and charts (`make charts` redraws the charts here) |
 | `results/` | benchmark and evaluation data |
 
 ---
@@ -264,7 +265,7 @@ PYTHONPATH=. .venv/bin/python -m pytest -q tests                                
 PYTHONPATH=. .venv/bin/python -m bench.vlm_probe --backend openai --models default      # VLM latency (agent running)
 make bench-quick      # one 74 s scripted session: TTFAB, barge-in, accuracy
 make bench            # full suite (~16 min)
-make eval charts      # VAD and vision evaluations (results/), charts (docs/)
+make eval charts      # VAD and vision evaluations (results/), charts (figures/)
 ```
 
 ---

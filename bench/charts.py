@@ -1,4 +1,4 @@
-"""Static charts for the report: reads results/*.json, writes docs/*.png."""
+"""Static charts for the report: reads results/*.json, writes figures/*.png (replacing the old ones)."""
 from __future__ import annotations
 
 import json
@@ -9,8 +9,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
-R = Path("results")      # benchmark / evaluation data
-D = Path("docs")         # charts, linked from README.md and docs/REPORT.pdf
+ROOT = Path(__file__).resolve().parent.parent   # project folder, wherever this is run from
+R = ROOT / "results"     # benchmark / evaluation data
+D = ROOT / "figures"     # charts, linked from README.md and embedded in REPORT.pdf
+D.mkdir(exist_ok=True)
 BLUE, ORANGE, AQUA, YELLOW, VIOLET = "#257de0", "#f47230", "#00b894", "#f2a600", "#6a4ce2"
 INK, INK2, GRID = "#1f1f1f", "#6b6b6b", "#e6e6e6"
 
@@ -138,7 +140,7 @@ def main():
     waterfall(b)
     ttft_sweep(b)
     vad_f1()
-    print("charts written to docs/")
+    print("charts written to", D)
 
 
 if __name__ == "__main__":
